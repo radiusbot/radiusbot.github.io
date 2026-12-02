@@ -22,7 +22,7 @@ The form posts to [FormSubmit](https://formsubmit.co), which forwards each messa
 ## Search (SEO)
 
 - `<title>`, meta description and headings use the terms people search for: Flutter, React Native, mobile app development, website development.
-- Structured data in `index.html` (JSON-LD): Organization (name, logo, services), WebSite (site name in results), both apps as MobileApplication, and the FAQ. Check it with Google's Rich Results Test after changes.
+- Structured data in `index.html` (JSON-LD): Organization (name, logo, services), WebSite (site name in results), each app as MobileApplication, and the FAQ. Check it with Google's Rich Results Test after changes.
 - `sitemap.xml` (update `lastmod` when the page changes) and `robots.txt`.
 - In Search Console: submit `https://radiusbot.com/sitemap.xml`, and request indexing after big changes.
 

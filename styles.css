@@ -24,6 +24,7 @@
     /* App accents, taken from each app's own icon. */
     --lexitile: #2563EB;
     --blockpuzzle: #C8552B;
+    --wmt: #2F4FC4;
 
     --bg-app: var(--black);
     --bg-surface: var(--navy-800);
@@ -582,6 +583,8 @@ ul, ol { padding: 0; list-style: none; }
 .showcase + .showcase { margin-top: var(--space-6); }
 
 .showcase-blockpuzzle { --app: var(--blockpuzzle); }
+
+.showcase-wmt { --app: var(--wmt); }
 
 @media (min-width: 960px) {
     .showcase { grid-template-columns: 1.05fr 0.95fr; }
