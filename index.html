@@ -82,10 +82,11 @@
             {
                 "@type": "MobileApplication",
                 "name": "Block Puzzle - Supreme",
-                "operatingSystem": "Android",
+                "operatingSystem": "Android, iOS",
                 "applicationCategory": "GameApplication",
                 "description": "A calm 8x8 block puzzle with Journey and Classic modes, no timer, and offline play.",
                 "url": "https://play.google.com/store/apps/details?id=com.radiusbot.blockpuzzle",
+                "sameAs": ["https://apps.apple.com/us/app/block-puzzle-supreme/id6831163334"],
                 "image": "https://radiusbot.com/assets/apps/blockpuzzle-icon.png",
                 "author": { "@id": "https://radiusbot.com/#organization" },
                 "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -118,7 +119,7 @@
     </script>
 
     <link rel="preload" as="image" href="/assets/apps/lexitile-search.jpg">
-    <link rel="stylesheet" href="/styles.css?v=7fdb6aa599">
+    <link rel="stylesheet" href="/styles.css?v=d289aef3af">
     <script src="/main.js?v=95db115299" defer></script>
 </head>
 <body>
@@ -158,6 +159,7 @@
             <nav class="nav" aria-label="Main">
                 <a href="#work">Our work</a>
                 <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
                 <a href="#process">Process</a>
                 <a href="#tech">Technology</a>
                 <a href="#faq">FAQ</a>
@@ -170,6 +172,7 @@
         <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
             <a href="#work">Our work</a>
             <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
             <a href="#process">Process</a>
             <a href="#tech">Technology</a>
             <a href="#faq">FAQ</a>
@@ -308,6 +311,7 @@
                         <ul class="tags" aria-label="Platforms and technology">
                             <li class="tag tag-accent">Built with Flutter</li>
                             <li class="tag">Android</li>
+                            <li class="tag">iPhone &amp; iPad</li>
                             <li class="tag">Phones &amp; tablets</li>
                             <li class="tag">Works offline</li>
                         </ul>
@@ -324,9 +328,11 @@
                             <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.radiusbot.blockpuzzle" target="_blank" rel="noopener">
                                 <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Get it on Google Play
                             </a>
-                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>App Store: coming soon</span>
+                            <a class="button button-primary" href="https://apps.apple.com/us/app/block-puzzle-supreme/id6831163334" target="_blank" rel="noopener">
+                                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Download on the App Store
+                            </a>
                         </div>
-                        <a class="privacy-link" href="https://radiusbot.github.io/blockpuzzle/" target="_blank" rel="noopener">
+                        <a class="privacy-link" href="https://radiusbot.com/blockpuzzle/" target="_blank" rel="noopener">
                             <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Block Puzzle privacy policy
                         </a>
                     </div>
@@ -422,6 +428,21 @@
                         <p>You get the code and the store and hosting accounts. Want us to keep it updated? Add ongoing maintenance.</p>
                     </li>
                 </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================ PRICING -->
+        <section id="pricing" class="section pricing" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="pricing-card">
+                    <p class="kicker">Pricing</p>
+                    <h2 id="pricing-title">Build your app starting from <span class="pricing-amount">$49 / &#8377;2,999</span> only</h2>
+                    <p>The final price depends on what your app needs. Tell us about your idea to get started.</p>
+                    <a href="#contact" class="button button-primary button-large">
+                        Get your product built
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                    </a>
+                </div>
             </div>
         </section>
 
