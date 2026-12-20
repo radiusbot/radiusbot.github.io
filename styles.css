@@ -25,6 +25,7 @@
     --lexitile: #2563EB;
     --blockpuzzle: #C8552B;
     --wmt: #2F4FC4;
+    --lac: #2E9A68;
 
     --bg-app: var(--black);
     --bg-surface: var(--navy-800);
@@ -611,9 +612,12 @@ ul, ol { padding: 0; list-style: none; }
 
 .showcase-wmt { --app: var(--wmt); }
 
+.showcase-lac { --app: var(--lac); }
+
 @media (min-width: 960px) {
     .showcase { grid-template-columns: 1.05fr 0.95fr; }
-    .showcase-blockpuzzle .showcase-media { order: -1; }
+    .showcase-blockpuzzle .showcase-media,
+    .showcase-lac .showcase-media { order: -1; }
 }
 
 .showcase-copy {
