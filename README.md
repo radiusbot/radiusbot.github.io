@@ -7,13 +7,15 @@ It's the developer website listed in Play Console, the App Store (Marketing URL)
 | File | What it is |
 |---|---|
 | `index.html` | The page: hero, our work, services, process, technology, why us, FAQ, contact. Every claim on it must be true: no invented stats, clients, awards or reviews. |
-| `styles.css` | All styling. Colours and type follow the RadiusBot brand guidelines (Night Navy, Radius Cyan, Avenir Next). |
+| `styles.css` | All styling. Colours and type follow the RadiusBot brand guidelines (Night Navy, Radius Cyan, Avenir Next). Light and dark themes: every theme-sensitive colour is a token defined in both the `:root, [data-theme="dark"]` and `[data-theme="light"]` blocks. |
+| `theme.js` | Light/dark theme for every page: the visitor's choice (saved in `localStorage`), else the system setting. Loaded in each page's `<head>` without `defer`, so the theme is set before the first paint; it also reveals the page's toggle button (top right of the header). |
 | `main.js` | Mobile menu, process tabs, contact form, scroll reveal. The page works without it. |
-| `assets/` | Logo lockup, icons, share image (`og-image.png`) and app screenshots/icons. |
+| `assets/` | Logo lockups (`lockup-on-dark.png`, `lockup-on-light.png`, one per theme), icons, share image (`og-image.png`) and app screenshots/icons. |
 | `favicon.ico`, `favicon.svg`, `site.webmanifest` | Browser-tab and Google Search icon. Google picks a square icon whose size is a multiple of 48px. |
 | `robots.txt`, `sitemap.xml` | Let search engines find the page. |
 | `app-ads.txt` | Authorized ad sellers. The Google line covers both the Android and iOS apps (publisher `pub-1337229327886397`). |
 | `google39ce9a81df6c3925.html` | Google Search Console ownership check. Don't delete. |
+| `tests/` | `node --test tests/*.test.mjs` (Node 20+, no dependencies): the theme script's behaviour, and checks that every page loads `theme.js` and has the toggle, both themes define the same tokens, and the `?v=` stamps are current. |
 
 ## Contact form
 
@@ -30,8 +32,12 @@ The form posts to [FormSubmit](https://formsubmit.co), which forwards each messa
 
 The brand kit (vector mark, lockups, guidelines) is kept outside this repo, in `RadiusBot Company/Logo` on the owner's Desktop. Icons here were exported from `out/logo/app-icon-1024.png`, `out/logo/mark.svg` and `out/logo/lockup-on-dark.png`.
 
+## Themes
+
+The homepage defaults to dark (the brand's look) and the privacy pages to their own light look when JavaScript is off; with it, `theme.js` picks the theme and shows the toggle. A new page needs: `<script src="/theme.js?v=…"></script>` in `<head>` after its styles (not `defer`), a `<button type="button" data-theme-toggle hidden>` last in its header holding an `icon-sun` and an `icon-moon`, and styles for both `[data-theme="light"]` and `[data-theme="dark"]`, including `--browser-chrome` (the mobile toolbar colour). The tests check all of this.
+
 ## Deploying
 
-After editing `styles.css` or `main.js`, update the `?v=` stamp on its link in `index.html` (first 10 characters of `shasum -a 256 <file>`). GitHub Pages lets browsers cache files for 10 minutes; a new stamp makes them fetch the new file at once instead of mixing new HTML with old styles.
+Run the tests. After editing `styles.css`, `main.js` or `theme.js`, update the `?v=` stamp on its link in every page that loads it (first 10 characters of `shasum -a 256 <file>`). GitHub Pages lets browsers cache files for 10 minutes; a new stamp makes them fetch the new file at once instead of mixing new HTML with old styles.
 
 Push to `main`. GitHub Pages updates within a few minutes. Google refreshes the search icon and site name the next time it crawls the page, which can take days to weeks; Search Console → URL Inspection → Request indexing speeds it up.
