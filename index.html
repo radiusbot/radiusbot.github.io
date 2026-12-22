@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>RadiusBot | Flutter &amp; React Native App and Website Development</title>
-    <meta name="description" content="RadiusBot builds mobile apps and websites with Flutter and React Native, from design to App Store and Google Play launch. Makers of Lexitile, Block Puzzle, Where is My Train and Land Area Converter.">
+    <meta name="description" content="RadiusBot builds mobile apps and websites with Flutter and React Native, from design to App Store and Google Play launch. Makers of Lexitile, Block Puzzle, Where is My Train, Land Area Converter and the Faceless and AI Influencer creator playbooks.">
     <link rel="canonical" href="https://radiusbot.com/">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#070C18">
@@ -110,6 +110,28 @@
                 "description": "Land area calculator and converter for Indian land units (guntha, cent, acre, bigha, sq ft and more), plot area from sides, land record shares and land value, in 12 languages.",
                 "url": "https://play.google.com/store/apps/details?id=com.radiusbot.landareaconverter",
                 "image": "https://radiusbot.com/assets/apps/lac-icon.png",
+                "author": { "@id": "https://radiusbot.com/#organization" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+            },
+            {
+                "@type": "MobileApplication",
+                "name": "Faceless Creator Playbook",
+                "operatingSystem": "Android, iOS",
+                "applicationCategory": "EducationalApplication",
+                "description": "600 step-by-step workflows for faceless YouTube, Shorts and Reels channels across 100 niches, with AI prompts, in 20 languages. Works offline.",
+                "url": "https://radiusbot.com/faceless-creator-playbook/",
+                "image": "https://radiusbot.com/assets/apps/faceless-icon.png",
+                "author": { "@id": "https://radiusbot.com/#organization" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+            },
+            {
+                "@type": "MobileApplication",
+                "name": "AI Influencer Playbook",
+                "operatingSystem": "Android, iOS",
+                "applicationCategory": "EducationalApplication",
+                "description": "Guided workflows and prompts to build a consistent AI influencer from 30 ready-made personas, in 20 languages. Works offline.",
+                "url": "https://radiusbot.com/ai-influencer-playbook/",
+                "image": "https://radiusbot.com/assets/apps/aiinf-icon.png",
                 "author": { "@id": "https://radiusbot.com/#organization" },
                 "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
             },
@@ -275,173 +297,141 @@
                         <p class="kicker">Our work</p>
                         <h2 id="work-title">Apps we built, launched and run</h2>
                     </div>
-                    <p>Four apps, each written once in Flutter and built for Android, iOS and the web from that one codebase. Three are live on Google Play, Block Puzzle is on the App Store too, and Land Area Converter is next. Your product gets the same care.</p>
+                    <p>Six apps, each written once in Flutter and shipped to Android and iOS from one codebase: word games, puzzles, travel and land tools for India, and two new playbooks for content creators. Your product gets the same care.</p>
                 </div>
 
-                <article class="showcase showcase-lexitile">
-                    <div class="showcase-copy">
-                        <div class="showcase-title">
-                            <img src="/assets/apps/lexitile-icon.png" width="64" height="64" alt="Lexitile app icon" loading="lazy">
-                            <div>
-                                <h3>Lexitile - Scrabble Dictionary</h3>
-                                <p>Word game dictionary</p>
-                            </div>
-                        </div>
-                        <ul class="tags" aria-label="Platforms and technology">
-                            <li class="tag tag-accent">Built with Flutter</li>
-                            <li class="tag tag-accent">50K+ downloads</li>
-                            <li class="tag">Android</li>
-                            <li class="tag">Subscriptions</li>
-                            <li class="tag">Works offline</li>
-                        </ul>
-                        <p class="showcase-text">
-                            A fast, offline word finder for word game players. Type a pattern,
-                            use * for any unknown letter, and see every word that fits, with its
-                            meaning and score.
-                        </p>
-                        <ul class="feature-list">
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Wildcard and prefix search across 191,454 words</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Definitions, related forms and tile-by-tile scores</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>Yearly, weekly and lifetime plans with a free trial</li>
-                        </ul>
-                        <div class="showcase-actions">
-                            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.financialfreedom.scabble" target="_blank" rel="noopener">
-                                <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Get it on Google Play
-                            </a>
-                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>App Store: coming soon</span>
-                        </div>
-                        <a class="privacy-link" href="https://radiusbot.github.io/lexitile/" target="_blank" rel="noopener">
-                            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Lexitile privacy policy
-                        </a>
-                    </div>
-                    <div class="showcase-media" aria-hidden="true">
-                        <img src="/assets/apps/lexitile-tiles.jpg" width="440" height="957" loading="lazy" alt="">
-                        <img src="/assets/apps/lexitile-word.jpg" width="440" height="957" loading="lazy" alt="">
-                    </div>
-                </article>
+                <div class="app-filter" role="toolbar" aria-label="Filter apps">
+                    <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>6</span></button>
+                    <button type="button" class="chip" data-filter="creator" aria-pressed="false">Creator tools <span>2</span></button>
+                    <button type="button" class="chip" data-filter="utility" aria-pressed="false">Everyday utilities <span>2</span></button>
+                    <button type="button" class="chip" data-filter="words" aria-pressed="false">Games &amp; words <span>2</span></button>
+                </div>
 
-                <article class="showcase showcase-blockpuzzle">
-                    <div class="showcase-copy">
-                        <div class="showcase-title">
-                            <img src="/assets/apps/blockpuzzle-icon.png" width="64" height="64" alt="Block Puzzle app icon" loading="lazy">
-                            <div>
-                                <h3>Block Puzzle - Supreme</h3>
-                                <p>Casual puzzle game</p>
+                <div class="app-grid">
+                    <article class="app-card app-lexitile" data-cat="words">
+                        <div class="app-card-media" aria-hidden="true">
+                            <img src="/assets/apps/lexitile-word.jpg" width="440" height="957" loading="lazy" alt="">
+                        </div>
+                        <div class="app-card-body">
+                            <div class="app-card-title">
+                                <img src="/assets/apps/lexitile-icon.png" width="52" height="52" alt="Lexitile app icon" loading="lazy">
+                                <div>
+                                    <h3>Lexitile - Scrabble Dictionary</h3>
+                                    <p>Word game dictionary</p>
+                                </div>
                             </div>
-                        </div>
-                        <ul class="tags" aria-label="Platforms and technology">
-                            <li class="tag tag-accent">Built with Flutter</li>
-                            <li class="tag">Android</li>
-                            <li class="tag">iPhone &amp; iPad</li>
-                            <li class="tag">Phones &amp; tablets</li>
-                            <li class="tag">Works offline</li>
-                        </ul>
-                        <p class="showcase-text">
-                            A calm 8&times;8 block puzzle. Drag pieces onto the board, clear rows
-                            and columns, and play at your own pace: no timer, no rush.
-                        </p>
-                        <ul class="feature-list">
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Journey mode with 100 levels, plus endless Classic</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg>Undo, automatic saving and offline play</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg>Light and dark themes, colorblind patterns</li>
-                        </ul>
-                        <div class="showcase-actions">
-                            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.radiusbot.blockpuzzle" target="_blank" rel="noopener">
-                                <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Get it on Google Play
-                            </a>
-                            <a class="button button-primary" href="https://apps.apple.com/us/app/block-puzzle-supreme/id6831163334" target="_blank" rel="noopener">
-                                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Download on the App Store
-                            </a>
-                        </div>
-                        <a class="privacy-link" href="https://radiusbot.com/blockpuzzle/" target="_blank" rel="noopener">
-                            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Block Puzzle privacy policy
-                        </a>
-                    </div>
-                    <div class="showcase-media" aria-hidden="true">
-                        <img src="/assets/apps/blockpuzzle-dark.jpg" width="440" height="957" loading="lazy" alt="">
-                        <img src="/assets/apps/blockpuzzle-colorblind.jpg" width="440" height="957" loading="lazy" alt="">
-                    </div>
-                </article>
-                <article class="showcase showcase-wmt">
-                    <div class="showcase-copy">
-                        <div class="showcase-title">
-                            <img src="/assets/apps/wmt-icon.png" width="64" height="64" alt="Where is My Train app icon" loading="lazy">
-                            <div>
-                                <h3>Where is My Train</h3>
-                                <p>Live train status and PNR for India</p>
+                            <p class="app-card-text">A fast, offline word finder for word game players: type a pattern, use * for unknown letters, see every word with its meaning and score.</p>
+                            <ul class="tags" aria-label="Platforms and details"><li class="tag tag-accent">50K+ downloads</li><li class="tag">Android</li><li class="tag">Subscriptions</li><li class="tag">Offline</li></ul>
+                            <div class="app-card-actions">
+                            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.financialfreedom.scabble" target="_blank" rel="noopener" aria-label="Lexitile on Google Play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a>
+                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>App Store soon</span>
                             </div>
+                            <a class="privacy-link" href="https://radiusbot.github.io/lexitile/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Privacy policy</a>
                         </div>
-                        <ul class="tags" aria-label="Platforms and technology">
-                            <li class="tag tag-accent">Built with Flutter</li>
-                            <li class="tag tag-accent">New</li>
-                            <li class="tag">Android</li>
-                            <li class="tag">Phones &amp; tablets</li>
-                            <li class="tag">12 languages</li>
-                        </ul>
-                        <p class="showcase-text">
-                            Track your train live, check PNR status and find trains between
-                            stations, all in one simple app. No login, no account, and your trips
-                            stay on your phone.
-                        </p>
-                        <ul class="feature-list">
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Live running status with the delay at every station</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>PNR status, waitlist and RAC explained, coach position</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>English, Hindi and 10 more Indian languages</li>
-                        </ul>
-                        <div class="showcase-actions">
-                            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.radiusbot.whereismytrain" target="_blank" rel="noopener">
-                                <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Get it on Google Play
-                            </a>
-                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>App Store: coming soon</span>
+                    </article>
+                    <article class="app-card app-faceless" data-cat="creator">
+                        <div class="app-card-media" aria-hidden="true">
+                            <img src="/assets/apps/faceless-home.jpg" width="440" height="957" loading="lazy" alt="">
                         </div>
-                        <a class="privacy-link" href="https://radiusbot.com/wmt-data/privacy.html" target="_blank" rel="noopener">
-                            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Where is My Train privacy policy
-                        </a>
-                    </div>
-                    <div class="showcase-media" aria-hidden="true">
-                        <img src="/assets/apps/wmt-live.jpg" width="440" height="957" loading="lazy" alt="">
-                        <img src="/assets/apps/wmt-pnr.jpg" width="440" height="957" loading="lazy" alt="">
-                    </div>
-                </article>
-                <article class="showcase showcase-lac" id="land-area-converter">
-                    <div class="showcase-copy">
-                        <div class="showcase-title">
-                            <img src="/assets/apps/lac-icon.png" width="64" height="64" alt="Land Area Converter app icon" loading="lazy">
-                            <div>
-                                <h3>Land Area Converter - India</h3>
-                                <p>Land units, plot area and record shares</p>
+                        <div class="app-card-body">
+                            <div class="app-card-title">
+                                <img src="/assets/apps/faceless-icon.png" width="52" height="52" alt="Faceless Creator Playbook app icon" loading="lazy">
+                                <div>
+                                    <h3>Faceless Creator Playbook</h3>
+                                    <p>Grow a channel without showing your face</p>
+                                </div>
                             </div>
+                            <p class="app-card-text">600 step-by-step workflows across 100 faceless niches, broken into 5-minute takes, with ready-to-copy AI prompts. Works offline, in 20 languages.</p>
+                            <ul class="tags" aria-label="Platforms and details"><li class="tag tag-accent">New</li><li class="tag">Android</li><li class="tag">iPhone</li><li class="tag">20 languages</li></ul>
+                            <div class="app-card-actions">
+                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>In store review on Google Play and the App Store</span>
+                            </div>
+                            <a class="privacy-link" href="/faceless-creator-playbook/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Privacy policy</a>
                         </div>
-                        <ul class="tags" aria-label="Platforms and technology">
-                            <li class="tag tag-accent">Built with Flutter</li>
-                            <li class="tag">Android</li>
-                            <li class="tag">Works offline</li>
-                            <li class="tag">12 languages</li>
-                        </ul>
-                        <p class="showcase-text">
-                            Convert guntha, bigha, cent, kanal, marla and every other Indian land
-                            unit, work out a plot's area from its measured sides, and split a
-                            Jamabandi or 7/12 share. No account, and everything stays on the phone.
-                        </p>
-                        <ul class="feature-list">
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>31 land units across India, with your state's units first</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg>Plot area from sides: rectangle, triangle, 4 sides and polygons</li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>Land record share, land value and PDF reports to send</li>
-                        </ul>
-                        <div class="showcase-actions">
-                            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.radiusbot.landareaconverter" target="_blank" rel="noopener">
-                                <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Get it on Google Play
-                            </a>
+                    </article>
+                    <article class="app-card app-aiinf" data-cat="creator">
+                        <div class="app-card-media" aria-hidden="true">
+                            <img src="/assets/apps/aiinf-home.jpg" width="440" height="957" loading="lazy" alt="">
                         </div>
-                        <a class="privacy-link" href="/land-area-converter/" target="_blank" rel="noopener">
-                            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Land Area Converter privacy policy
-                        </a>
-                    </div>
-                    <div class="showcase-media" aria-hidden="true">
-                        <img src="/assets/apps/lac-plot.jpg" width="440" height="957" loading="lazy" alt="">
-                        <img src="/assets/apps/lac-share.jpg" width="440" height="957" loading="lazy" alt="">
-                    </div>
-                </article>
+                        <div class="app-card-body">
+                            <div class="app-card-title">
+                                <img src="/assets/apps/aiinf-icon.png" width="52" height="52" alt="AI Influencer Playbook app icon" loading="lazy">
+                                <div>
+                                    <h3>AI Influencer Playbook</h3>
+                                    <p>Build a consistent AI influencer</p>
+                                </div>
+                            </div>
+                            <p class="app-card-text">Pick one of 30 ready-made personas and follow guided workflows and prompts to keep the same face in every post. No camera needed.</p>
+                            <ul class="tags" aria-label="Platforms and details"><li class="tag tag-accent">New</li><li class="tag">Android</li><li class="tag">iPhone</li><li class="tag">20 languages</li></ul>
+                            <div class="app-card-actions">
+                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>In store review on Google Play and the App Store</span>
+                            </div>
+                            <a class="privacy-link" href="/ai-influencer-playbook/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Privacy policy</a>
+                        </div>
+                    </article>
+                    <article class="app-card app-blockpuzzle" data-cat="words">
+                        <div class="app-card-media" aria-hidden="true">
+                            <img src="/assets/apps/blockpuzzle-dark.jpg" width="440" height="957" loading="lazy" alt="">
+                        </div>
+                        <div class="app-card-body">
+                            <div class="app-card-title">
+                                <img src="/assets/apps/blockpuzzle-icon.png" width="52" height="52" alt="Block Puzzle app icon" loading="lazy">
+                                <div>
+                                    <h3>Block Puzzle - Supreme</h3>
+                                    <p>Casual puzzle game</p>
+                                </div>
+                            </div>
+                            <p class="app-card-text">A calm 8×8 block puzzle with 100 Journey levels and endless Classic. Undo, auto-save, dark mode and colorblind patterns. No timer, no rush.</p>
+                            <ul class="tags" aria-label="Platforms and details"><li class="tag">Android</li><li class="tag">iPhone &amp; iPad</li><li class="tag">Offline</li></ul>
+                            <div class="app-card-actions">
+                            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.radiusbot.blockpuzzle" target="_blank" rel="noopener" aria-label="Block Puzzle on Google Play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a>
+                            <a class="store-btn" href="https://apps.apple.com/us/app/block-puzzle-supreme/id6831163334" target="_blank" rel="noopener" aria-label="Block Puzzle on the App Store"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>App Store</a>
+                            </div>
+                            <a class="privacy-link" href="https://radiusbot.com/blockpuzzle/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Privacy policy</a>
+                        </div>
+                    </article>
+                    <article class="app-card app-wmt" data-cat="utility">
+                        <div class="app-card-media" aria-hidden="true">
+                            <img src="/assets/apps/wmt-live.jpg" width="440" height="957" loading="lazy" alt="">
+                        </div>
+                        <div class="app-card-body">
+                            <div class="app-card-title">
+                                <img src="/assets/apps/wmt-icon.png" width="52" height="52" alt="Where is My Train app icon" loading="lazy">
+                                <div>
+                                    <h3>Where is My Train</h3>
+                                    <p>Live train status and PNR for India</p>
+                                </div>
+                            </div>
+                            <p class="app-card-text">Live running status with the delay at every station, PNR status with waitlist explained, and trains between stations. No login.</p>
+                            <ul class="tags" aria-label="Platforms and details"><li class="tag">Android</li><li class="tag">12 languages</li><li class="tag">No account</li></ul>
+                            <div class="app-card-actions">
+                            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.radiusbot.whereismytrain" target="_blank" rel="noopener" aria-label="Where is My Train on Google Play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a>
+                            <span class="soon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>App Store soon</span>
+                            </div>
+                            <a class="privacy-link" href="https://radiusbot.com/wmt-data/privacy.html" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Privacy policy</a>
+                        </div>
+                    </article>
+                    <article class="app-card app-lac" data-cat="utility">
+                        <div class="app-card-media" aria-hidden="true">
+                            <img src="/assets/apps/lac-plot.jpg" width="440" height="957" loading="lazy" alt="">
+                        </div>
+                        <div class="app-card-body">
+                            <div class="app-card-title">
+                                <img src="/assets/apps/lac-icon.png" width="52" height="52" alt="Land Area Converter app icon" loading="lazy">
+                                <div>
+                                    <h3>Land Area Converter - India</h3>
+                                    <p>Land units, plot area and record shares</p>
+                                </div>
+                            </div>
+                            <p class="app-card-text">Convert guntha, bigha, cent and 28 more Indian land units, work out a plot’s area from its sides, and split a 7/12 or Jamabandi share.</p>
+                            <ul class="tags" aria-label="Platforms and details"><li class="tag">Android</li><li class="tag">12 languages</li><li class="tag">Offline</li></ul>
+                            <div class="app-card-actions">
+                            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.radiusbot.landareaconverter" target="_blank" rel="noopener" aria-label="Land Area Converter on Google Play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Google Play</a>
+                            </div>
+                            <a class="privacy-link" href="/land-area-converter/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Privacy policy</a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 

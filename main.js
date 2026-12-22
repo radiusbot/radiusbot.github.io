@@ -223,7 +223,7 @@ function setUpReveal() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const targets = document.querySelectorAll(
-        '.section-head, .promise-inner, .showcase, .service, .banner, .process, .tech-card, .why, .faq details, .contact-intro, .form-card',
+        '.section-head, .promise-inner, .app-card, .service, .banner, .process, .tech-card, .why, .faq details, .contact-intro, .form-card',
     );
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -239,3 +239,24 @@ function setUpReveal() {
         observer.observe(target);
     });
 }
+
+// ------------------------------------------------------------- app filter
+
+function setUpAppFilter() {
+    const chips = document.querySelectorAll('.app-filter .chip');
+    const cards = document.querySelectorAll('.app-grid .app-card');
+    if (!chips.length || !cards.length) return;
+    chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+            const filter = chip.dataset.filter;
+            chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+            cards.forEach((card) => {
+                const show = filter === 'all' || card.dataset.cat === filter;
+                card.hidden = !show;
+                if (show) card.classList.add('is-visible');
+            });
+        });
+    });
+}
+
+document.addEventListener('DOMContentLoaded', setUpAppFilter);
