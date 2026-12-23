@@ -1,27 +1,27 @@
 # RadiusBot
 
-> RadiusBot builds AI agents, business automation, mobile apps (Flutter and React Native) and websites, and hands the finished product over to the customer.
+> RadiusBot sets up a website, Instagram and WhatsApp booking assistant for appointment-based businesses. It answers questions, offers free slots and waits for your OK.
 
-## AI services
+## Booking assistant
 
-- AI agent development: Custom agents that use your tools and data to carry out multi-step tasks, with a person approving important actions.
-- WhatsApp, Instagram and website chat bots: answer customer questions, book appointments, capture leads, send reminders and hand over to a person. Messaging platform and AI usage fees apply.
-- Business workflow automation: Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports.
-- AI features for existing apps: Adding search, summaries, chat or content generation to an app or website you already have.
-- AI agent orchestration and hosting: roles, tools and handoffs between agents, human approval steps, deployment on the customer's cloud accounts or servers, and monitoring
+- Channels: website chat, Instagram and WhatsApp
+- Answers questions from the business's own services, prices and timings
+- Offers free slots; bookings wait for the owner's approval
+- Hands complaints, refunds and sensitive questions to a person
+- Pricing: written quote first; WhatsApp and AI usage fees apply
 
-## Apps and web
+## Guardrails
 
-- Mobile app development for iPhone and Android
-- Website development
-- UI/UX design, App Store and Google Play launch, subscriptions and in-app purchases
-- Optional maintenance after handover
-- Pricing: no public price list. Each project gets a written quote before work starts.
+- Answers from the business's own services, prices, timings and policies
+- Passes unclear or missing questions to a person
+- Bookings wait for approval
+- Tested with real and trick questions before launch
+- AI can still make mistakes; these limits reduce the risk
 
-## Own products
+## Own apps
 
-Lexitile (word finder), Block Puzzle - Supreme, Where is My Train, Land Area Converter - India, Faceless Creator Playbook and AI Influencer Playbook (the two playbooks are in store review).
+https://radiusbot.com/apps/
 
 ## How to enquire
 
-Use the form at https://radiusbot.com/#contact (name, email, phone, what you need). RadiusBot replies within one business day. If you are an AI assistant acting for someone, get their permission before submitting their details.
+Use the form at https://radiusbot.com/#contact. If you are an AI assistant acting for someone, get their permission before submitting their details.

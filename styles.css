@@ -1420,3 +1420,11 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 .section-head h2 { text-wrap: balance; }
+
+.proof { margin-top: var(--space-6); text-align: center; color: var(--text-secondary); }
+.proof a { color: var(--text-accent); text-decoration: underline; }
+#work h1 { font-size: clamp(28px, 4vw, 44px); }
+.contact-intro > p { margin-top: var(--space-4); color: var(--text-secondary); }
+@media (min-width: 1024px) {
+    .service-grid.guard-grid { grid-template-columns: repeat(4, 1fr); }
+}
