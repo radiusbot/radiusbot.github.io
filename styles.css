@@ -3,12 +3,7 @@
  * Night Navy surfaces, Marigold as the signal colour, Cloud text,
  * Slate supporting text, Avenir Next.
  *
- * Two themes, chosen by data-theme on <html> (set by theme.js from the
- * visitor's choice or, until they choose, the system setting). Dark is the
- * brand's own look and the default; light follows the brand's on-white
- * rules: navy buttons and muted slate-blue accents (bright colours glare on white).
- * Every theme-sensitive value goes through a semantic token below; the raw
- * palette is used directly only for surfaces that look the same in both.
+ * One dark theme.
  */
 
 :root {
@@ -59,8 +54,7 @@
 
 /* ---------------------------------------------------------------- themes */
 
-:root,
-[data-theme="dark"] {
+:root {
     color-scheme: dark;
     --browser-chrome: var(--navy-900); /* <meta name="theme-color">, set by theme.js */
 
@@ -111,58 +105,6 @@
 
     --shadow-card: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
     --glow-accent: 0 0 0 1px var(--accent-line), 0 12px 40px -8px rgba(240, 162, 2, 0.5);
-}
-
-[data-theme="light"] {
-    color-scheme: light;
-    --browser-chrome: #F7FAFC;
-
-    --bg-app: #FFFFFF;
-    --bg-alt: #F4F6F8;
-    --bg-surface: #FFFFFF;
-    --bg-surface-2: #F1F5F9;
-    --bg-panel: #FFFFFF;
-    --bg-subtle: #FFFFFF;
-    --bg-hover: rgba(11, 19, 36, 0.05);
-    --bg-header: rgba(247, 250, 252, 0.96);
-    --bg-pill: #FFFFFF;
-    --bg-inverse: var(--navy-800);
-    --bg-inverse-hover: var(--navy-700);
-    --text-inverse: var(--cloud);
-
-    --border: rgba(11, 19, 36, 0.1);
-    --border-strong: rgba(11, 19, 36, 0.2);
-    --text-primary: var(--navy-800);
-    --text-secondary: #33445E;
-    --text-muted: #56667D;
-    --text-accent: #3A5A78; /* teal deepened to 4.5:1 on --bg-alt */
-    --text-accent-bright: #3A5A78;
-    --danger: #C62828;
-
-    --accent: #1B2D4D;
-    --accent-hover: #12203A;
-    --on-accent: #FFFFFF;
-    --accent-soft: rgba(27, 45, 77, 0.05);
-    --accent-line: rgba(27, 45, 77, 0.18);
-    --accent-gradient: linear-gradient(100deg, #3A5A78, #3A5A78);
-    --focus-halo: rgba(58, 90, 120, 0.25);
-
-    --hero-glow-low: transparent;
-    --hero-glow-high: transparent;
-    --stars-display: none;
-    --showcase-from: #FFFFFF;
-    --showcase-to: #EDF2F8;
-    --card-from: #FFFFFF;
-    --card-to: #F3F7FB;
-    --banner-from: #E8EFFB;
-    --banner-to: #FFFFFF;
-    --banner-glow: transparent;
-    --contact-glow: transparent;
-    --logo-flutter: #0468D7;
-    --logo-react: #087EA4;
-
-    --shadow-card: 0 24px 60px -30px rgba(11, 19, 36, 0.25);
-    --glow-accent: none;
 }
 
 @media (min-width: 640px) {
@@ -399,14 +341,6 @@ ul, ol { padding: 0; list-style: none; }
     .brand img { width: 156px; }
 }
 
-/* Each lockup is drawn for one background: white wordmark on dark, navy
-   on light. Without theme.js the dark theme applies, so the light one
-   starts hidden. */
-.logo-on-light,
-[data-theme="light"] .logo-on-dark { display: none; }
-
-[data-theme="light"] .logo-on-light { display: block; }
-
 .nav { display: none; }
 
 .nav a:not(.button) {
@@ -442,11 +376,6 @@ ul, ol { padding: 0; list-style: none; }
 .icon-button:hover { border-color: var(--border-strong); background: var(--bg-hover); }
 
 .icon-button[hidden] { display: none; }
-
-/* Shows where a click takes you: the sun on the dark theme, the moon on
-   the light one. theme.js reveals the button; without it there's no choice. */
-[data-theme="dark"] .theme-toggle .icon-moon,
-[data-theme="light"] .theme-toggle .icon-sun { display: none; }
 
 .mobile-nav {
     display: grid;
@@ -627,7 +556,7 @@ ul, ol { padding: 0; list-style: none; }
 
 .run-step { display: grid; gap: 2px; padding: var(--space-3) var(--space-4); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
 
-.run-lead { border-color: var(--text-primary); background: var(--text-primary); color: var(--bg-app); }
+.run-lead { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
 
 .run .run-lead span { color: inherit; opacity: 0.8; }
 
