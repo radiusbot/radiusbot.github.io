@@ -21,6 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setUpMobileMenu();
     setUpProcessTabs();
     setUpContactForm();
+    setUpTopicLinks();
     setUpReveal();
     document.getElementById('year').textContent = String(new Date().getFullYear());
 });
@@ -82,6 +83,14 @@ function setUpProcessTabs() {
 
     root.classList.add('is-enhanced');
     select(0, false);
+}
+
+// A button such as "Automate my business" pre-selects its topic in the form.
+function setUpTopicLinks() {
+    const form = document.getElementById('contact-form');
+    document.querySelectorAll('a[data-topic]').forEach((link) => {
+        link.addEventListener('click', () => { form.elements.topic.value = link.dataset.topic; });
+    });
 }
 
 // ----------------------------------------------------------- contact form
@@ -223,7 +232,7 @@ function setUpReveal() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const targets = document.querySelectorAll(
-        '.section-head, .promise-inner, .app-card, .service, .banner, .process, .tech-card, .why, .faq details, .contact-intro, .form-card',
+        '.section-head, .promise-inner, .app-card, .service, .banner, .process, .tech-card, .why, .faq details, .agent-demo, .contact-intro, .form-card',
     );
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {

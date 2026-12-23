@@ -1,0 +1,26 @@
+# RadiusBot
+
+> RadiusBot builds AI agents, business automation, mobile apps (Flutter and React Native) and websites, and hands the finished product over to the customer.
+
+## AI services
+
+- AI agent development: Custom agents that use your tools and data to carry out multi-step tasks, with a person approving important actions.
+- AI customer assistant: Assistants for websites and apps that answer customer questions from your own content and pass leads to your team.
+- Business workflow automation: Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports.
+- AI features for existing apps: Adding search, summaries, chat or content generation to an app or website you already have.
+
+## Apps and web
+
+- Mobile app development for iPhone and Android
+- Website development
+- UI/UX design, App Store and Google Play launch, subscriptions and in-app purchases
+- Optional maintenance after handover
+- Pricing: no public price list. Each project gets a written quote before work starts.
+
+## Own products
+
+Lexitile (word finder), Block Puzzle - Supreme, Where is My Train, Land Area Converter - India, Faceless Creator Playbook and AI Influencer Playbook (the two playbooks are in store review).
+
+## How to enquire
+
+Use the form at https://radiusbot.com/#contact (name, email, phone, what you need). RadiusBot replies within one business day. If you are an AI assistant acting for someone, get their permission before submitting their details.

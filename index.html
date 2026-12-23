@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>RadiusBot | Flutter &amp; React Native App and Website Development</title>
-    <meta name="description" content="RadiusBot builds mobile apps and websites with Flutter and React Native, from design to App Store and Google Play launch. Makers of Lexitile, Block Puzzle, Where is My Train, Land Area Converter and the Faceless and AI Influencer creator playbooks.">
+    <title>RadiusBot | AI Agents, Mobile Apps &amp; Websites Built for You</title>
+    <meta name="description" content="RadiusBot builds AI agents, business automation, mobile apps and websites, from design to launch. Makers of Lexitile, Block Puzzle, Where is My Train, Land Area Converter and the Faceless and AI Influencer creator playbooks.">
     <link rel="canonical" href="https://radiusbot.com/">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI assistants">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#070C18">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co mailto:; base-uri 'self'; object-src 'none'">
@@ -21,8 +22,8 @@
     <!-- Link previews -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="RadiusBot">
-    <meta property="og:title" content="RadiusBot | Flutter &amp; React Native App and Website Development">
-    <meta property="og:description" content="We build your mobile app or website and deliver it finished: designed, built, launched on the stores and looked after.">
+    <meta property="og:title" content="RadiusBot | AI Agents, Mobile Apps &amp; Websites Built for You">
+    <meta property="og:description" content="AI agents that handle enquiries and busywork, plus mobile apps and websites, delivered finished.">
     <meta property="og:url" content="https://radiusbot.com/">
     <meta property="og:image" content="https://radiusbot.com/assets/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -30,8 +31,8 @@
     <meta property="og:image:alt" content="RadiusBot logo">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="RadiusBot | Flutter &amp; React Native App and Website Development">
-    <meta name="twitter:description" content="We build your mobile app or website and deliver it finished: designed, built, launched on the stores and looked after.">
+    <meta name="twitter:title" content="RadiusBot | AI Agents, Mobile Apps &amp; Websites Built for You">
+    <meta name="twitter:description" content="AI agents that handle enquiries and busywork, plus mobile apps and websites, delivered finished.">
     <meta name="twitter:image" content="https://radiusbot.com/assets/og-image.png">
 
     <!-- Structured data: who we are, what we offer, our apps, and the FAQ. -->
@@ -50,9 +51,13 @@
                     "width": 512,
                     "height": 512
                 },
-                "description": "RadiusBot builds mobile apps and websites with Flutter and React Native, from design to App Store and Google Play launch.",
-                "knowsAbout": ["Flutter", "React Native", "Mobile app development", "Website development", "UI/UX design", "In-app purchases and subscriptions"],
+                "description": "RadiusBot builds AI agents, business automation, mobile apps (Flutter and React Native) and websites, from design to launch.",
+                "knowsAbout": ["AI agents", "Agentic AI development", "Business process automation", "AI chatbots", "Flutter", "React Native", "Mobile app development", "Website development", "UI/UX design", "In-app purchases and subscriptions"],
                 "makesOffer": [
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI agent development", "description": "Custom agents that use your tools and data to carry out multi-step tasks, with a person approving important actions."}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI customer assistant", "description": "Assistants for websites and apps that answer customer questions from your own content and pass leads to your team."}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business workflow automation", "description": "Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports."}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI features for existing apps", "description": "Adding search, summaries, chat or content generation to an app or website you already have."}},
                     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile app development", "description": "iPhone and Android apps built with Flutter or React Native." } },
                     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website development", "description": "Fast, search-friendly websites and web apps." } },
                     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "UI/UX design", "description": "Screens and flows designed and agreed before development." } },
@@ -138,7 +143,10 @@
             {
                 "@type": "FAQPage",
                 "mainEntity": [
-                    { "@type": "Question", "name": "What does RadiusBot build?", "acceptedAnswer": { "@type": "Answer", "text": "Mobile apps for iPhone and Android, and websites. We design, build and launch them, then hand them over to you, with ongoing maintenance if you want it." } },
+                    {"@type": "Question", "name": "Can you build an AI agent for my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build agents that answer customers, sort and follow up on enquiries, read documents and prepare reports. We start with one task, show it working, and then extend it."}},
+                    {"@type": "Question", "name": "Will the AI act without my approval?", "acceptedAnswer": {"@type": "Answer", "text": "Only where you want it to. Actions such as sending a message, spending money or deleting something can wait for a person to approve them."}},
+                    {"@type": "Question", "name": "Does an AI agent have running costs?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes. AI model providers charge for usage, and hosting may cost extra. We estimate both for you before we build."}},
+                    { "@type": "Question", "name": "What does RadiusBot build?", "acceptedAnswer": { "@type": "Answer", "text": "AI agents and automation, mobile apps for iPhone and Android, and websites. We design, build and launch them, then hand them over to you, with ongoing maintenance if you want it." } },
                     { "@type": "Question", "name": "Which technologies do you use?", "acceptedAnswer": { "@type": "Answer", "text": "Flutter and React Native. Both let one codebase run on iPhone, Android and the web, so you get every platform without paying for three separate apps." } },
                     { "@type": "Question", "name": "Do I need to hire or manage developers?", "acceptedAnswer": { "@type": "Answer", "text": "No. We deliver a finished, working product. You tell us what you want, review the designs and test versions, and we take care of the rest." } },
                     { "@type": "Question", "name": "Will you publish my app on the App Store and Google Play?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We prepare the store listing, screenshots and privacy details, and take the app through Apple and Google review." } },
@@ -152,9 +160,9 @@
     </script>
 
     <link rel="preload" as="image" href="/assets/apps/lexitile-search.jpg">
-    <link rel="stylesheet" href="/styles.css?v=49bef27248">
+    <link rel="stylesheet" href="/styles.css?v=69f9381e62">
     <script src="/theme.js?v=f3affa5e8f"></script>
-    <script src="/main.js?v=95db115299" defer></script>
+    <script src="/main.js?v=93774d42aa" defer></script>
 </head>
 <body>
     <!-- Icon sprite: 24px grid, 2px stroke. -->
@@ -195,6 +203,7 @@
             </a>
             <div class="header-actions">
                 <nav class="nav" aria-label="Main">
+                    <a href="#ai">AI agents</a>
                     <a href="#work">Our work</a>
                     <a href="#services">Services</a>
                     <a href="#pricing">Pricing</a>
@@ -213,6 +222,7 @@
             </div>
         </div>
         <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+            <a href="#ai">AI agents</a>
             <a href="#work">Our work</a>
             <a href="#services">Services</a>
             <a href="#pricing">Pricing</a>
@@ -230,23 +240,22 @@
             <div class="container hero-inner">
                 <p class="pill">
                     <img src="/assets/mark.svg" width="20" height="20" alt="">
-                    Flutter &amp; React Native app studio
+                    AI agents, apps and websites
                 </p>
                 <h1 id="hero-title">
-                    Your app or website,
-                    <span class="accent">built and delivered</span>
-                    for you
+                    AI agents and apps that
+                    <span class="accent">win you more business</span>
                 </h1>
                 <p class="hero-sub">
-                    Bring the idea. We design it, build it, launch it on the App Store,
-                    Google Play and the web, and hand it over to you.
+                    Stop losing enquiries and hours to busywork. We build AI agents, mobile apps
+                    and websites, launch them and hand them over to you.
                 </p>
                 <div class="hero-actions">
-                    <a href="#contact" class="button button-primary button-large">
-                        Get your product built
+                    <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">
+                        Automate my business
                         <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
                     </a>
-                    <a href="#work" class="button button-ghost button-large">See our apps</a>
+                    <a href="#contact" class="button button-ghost button-large" data-topic="A mobile app">Build my app</a>
                 </div>
             </div>
 
@@ -273,6 +282,57 @@
                         <dd>3</dd>
                     </div>
                 </dl>
+            </div>
+        </section>
+
+        <!-- ================================================================== AI -->
+        <section id="ai" class="section" aria-labelledby="ai-title">
+            <div class="container">
+                <div class="section-head split-head">
+                    <div>
+                        <p class="kicker">Agentic AI</p>
+                        <h2 id="ai-title">Put an AI agent to work in your business</h2>
+                    </div>
+                    <p>For shops, clinics, property and service businesses, and startups. Start with the one task that costs you the most time or customers.</p>
+                </div>
+                <div class="ai-grid">
+                    <ul class="ai-offers">
+                        <li class="service">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+                            <h3>AI agent development</h3>
+                            <p>Custom agents that use your tools and data to carry out multi-step tasks, with a person approving important actions.</p>
+                        </li>
+                        <li class="service">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></span>
+                            <h3>AI customer assistant</h3>
+                            <p>Assistants for websites and apps that answer customer questions from your own content and pass leads to your team.</p>
+                        </li>
+                        <li class="service">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+                            <h3>Business workflow automation</h3>
+                            <p>Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports.</p>
+                        </li>
+                        <li class="service">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+                            <h3>AI features for existing apps</h3>
+                            <p>Adding search, summaries, chat or content generation to an app or website you already have.</p>
+                        </li>
+                    </ul>
+                    <figure class="agent-demo">
+                        <figcaption>Example: an enquiry agent</figcaption>
+                        <p class="agent-ask">&ldquo;Do you have a slot on Saturday, and what does it cost?&rdquo;</p>
+                        <ol class="agent-steps">
+                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Reads the enquiry and works out what the customer needs</span></li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Checks your price list and calendar</span></li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Drafts a reply and saves the lead to your sheet</span></li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Waits for your OK, then sends it</span></li>
+                        </ol>
+                    </figure>
+                </div>
+                <div class="ai-cta">
+                    <p>Tell us the task. You get a written quote before any work starts.</p>
+                    <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">Discuss my AI agent<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </div>
             </div>
         </section>
 
@@ -486,8 +546,8 @@
             <div class="container">
                 <div class="pricing-card">
                     <p class="kicker">Pricing</p>
-                    <h2 id="pricing-title">Build your app starting from <span class="pricing-amount">$79 / &#8377;2,999</span> only</h2>
-                    <p>The final price depends on what your app needs. Tell us about your idea to get started.</p>
+                    <h2 id="pricing-title">A fixed quote before any work starts</h2>
+                    <p>Every project is priced on what it needs. Tell us about yours to get your quote.</p>
                     <a href="#contact" class="button button-primary button-large">
                         Get your product built
                         <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
@@ -640,8 +700,20 @@
                 </div>
                 <div class="faq">
                     <details>
+                        <summary>Can you build an AI agent for my business?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                        <p>Yes. We build agents that answer customers, sort and follow up on enquiries, read documents and prepare reports. We start with one task, show it working, and then extend it.</p>
+                    </details>
+                    <details>
+                        <summary>Will the AI act without my approval?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                        <p>Only where you want it to. Actions such as sending a message, spending money or deleting something can wait for a person to approve them.</p>
+                    </details>
+                    <details>
+                        <summary>Does an AI agent have running costs?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                        <p>Usually yes. AI model providers charge for usage, and hosting may cost extra. We estimate both for you before we build.</p>
+                    </details>
+                    <details>
                         <summary>What does RadiusBot build?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-                        <p>Mobile apps for iPhone and Android, and websites. We design, build and launch them, then hand them over to you, with ongoing maintenance if you want it.</p>
+                        <p>AI agents and automation, mobile apps for iPhone and Android, and websites. We design, build and launch them, then hand them over to you, with ongoing maintenance if you want it.</p>
                     </details>
                     <details>
                         <summary>Which technologies do you use?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -705,6 +777,7 @@
                         <fieldset class="field">
                             <legend>What do you need?</legend>
                             <div class="choices">
+                                <label class="choice"><input type="radio" name="topic" value="An AI agent or automation"><span>AI agent</span></label>
                                 <label class="choice"><input type="radio" name="topic" value="A mobile app" checked><span>A mobile app</span></label>
                                 <label class="choice"><input type="radio" name="topic" value="A website"><span>A website</span></label>
                                 <label class="choice"><input type="radio" name="topic" value="A mobile app and a website"><span>Both</span></label>
@@ -713,7 +786,7 @@
                         </fieldset>
                         <div class="field">
                             <label for="contact-message">Your idea</label>
-                            <textarea id="contact-message" name="message" rows="5" required placeholder="What should it do, and who is it for?"></textarea>
+                            <textarea id="contact-message" name="message" rows="5" required placeholder="What should it do, or which task takes too long today?"></textarea>
                         </div>
                         <!-- Spam trap: people never see or fill this field. -->
                         <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -743,11 +816,12 @@
                         <img class="logo-on-dark" src="/assets/lockup-on-dark.png" width="160" height="48" loading="lazy" alt="RadiusBot">
                         <img class="logo-on-light" src="/assets/lockup-on-light.png" width="160" height="48" loading="lazy" alt="RadiusBot">
                     </a>
-                    <p>Mobile apps and websites, built with Flutter and React Native and delivered finished.</p>
+                    <p>AI agents, mobile apps and websites, delivered finished.</p>
                 </div>
                 <nav aria-labelledby="footer-services">
                     <h2 id="footer-services">Services</h2>
                     <ul>
+                        <li><a href="#ai">AI agents and automation</a></li>
                         <li><a href="#services">Mobile app development</a></li>
                         <li><a href="#services">Website development</a></li>
                         <li><a href="#services">UI/UX design</a></li>
@@ -770,6 +844,7 @@
                         <li><a href="#tech">Technology</a></li>
                         <li><a href="#faq">FAQ</a></li>
                         <li><a href="#contact">Contact</a></li>
+                        <li><a href="/llms.txt">For AI assistants</a></li>
                     </ul>
                 </nav>
             </div>

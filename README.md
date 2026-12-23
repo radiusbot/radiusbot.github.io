@@ -12,6 +12,7 @@ It's the developer website listed in Play Console, the App Store (Marketing URL)
 | `main.js` | Mobile menu, process tabs, contact form, scroll reveal. The page works without it. |
 | `assets/` | Logo lockups (`lockup-on-dark.png`, `lockup-on-light.png`, one per theme), icons, share image (`og-image.png`) and app screenshots/icons. |
 | `favicon.ico`, `favicon.svg`, `site.webmanifest` | Browser-tab and Google Search icon. Google picks a square icon whose size is a multiple of 48px. |
+| `llms.txt` | Plain-text summary of services for AI assistants. Keep it in step with the page. |
 | `robots.txt`, `sitemap.xml` | Let search engines find the page. |
 | `app-ads.txt` | Authorized ad sellers. The Google line covers both the Android and iOS apps (publisher `pub-1337229327886397`). |
 | `google39ce9a81df6c3925.html` | Google Search Console ownership check. Don't delete. |
