@@ -6,7 +6,7 @@
  * Two themes, chosen by data-theme on <html> (set by theme.js from the
  * visitor's choice or, until they choose, the system setting). Dark is the
  * brand's own look and the default; light follows the brand's on-white
- * rules: navy text and deep teal for accents (the bright cyan glares on white).
+ * rules: navy buttons and muted slate-blue accents (bright colours glare on white).
  * Every theme-sensitive value goes through a semantic token below; the raw
  * palette is used directly only for surfaces that look the same in both.
  */
@@ -135,20 +135,20 @@
     --text-primary: var(--navy-800);
     --text-secondary: #33445E;
     --text-muted: #56667D;
-    --text-accent: #0A6A85; /* teal deepened to 4.5:1 on --bg-alt */
-    --text-accent-bright: #0A6A85;
+    --text-accent: #3A5A78; /* teal deepened to 4.5:1 on --bg-alt */
+    --text-accent-bright: #3A5A78;
     --danger: #C62828;
 
-    --accent: #0B6E8A;
-    --accent-hover: #095A72;
+    --accent: #1B2D4D;
+    --accent-hover: #12203A;
     --on-accent: #FFFFFF;
-    --accent-soft: rgba(11, 110, 138, 0.08);
-    --accent-line: rgba(11, 110, 138, 0.3);
-    --accent-gradient: linear-gradient(100deg, #0B6E8A, #2457C5);
-    --focus-halo: rgba(11, 110, 138, 0.25);
+    --accent-soft: rgba(27, 45, 77, 0.05);
+    --accent-line: rgba(27, 45, 77, 0.18);
+    --accent-gradient: linear-gradient(100deg, #3A5A78, #3A5A78);
+    --focus-halo: rgba(58, 90, 120, 0.25);
 
-    --hero-glow-low: rgba(36, 87, 197, 0.08);
-    --hero-glow-high: rgba(11, 110, 138, 0.07);
+    --hero-glow-low: rgba(58, 90, 120, 0.05);
+    --hero-glow-high: transparent;
     --stars-display: none;
     --showcase-from: #FFFFFF;
     --showcase-to: #EDF2F8;
@@ -156,13 +156,13 @@
     --card-to: #F3F7FB;
     --banner-from: #E8EFFB;
     --banner-to: #FFFFFF;
-    --banner-glow: rgba(36, 87, 197, 0.12);
-    --contact-glow: rgba(36, 87, 197, 0.08);
+    --banner-glow: transparent;
+    --contact-glow: transparent;
     --logo-flutter: #0468D7;
     --logo-react: #087EA4;
 
     --shadow-card: 0 24px 60px -30px rgba(11, 19, 36, 0.25);
-    --glow-cyan: 0 0 0 1px var(--accent-line), 0 12px 32px -14px rgba(11, 110, 138, 0.45);
+    --glow-cyan: 0 14px 34px -22px rgba(11, 19, 36, 0.3);
 }
 
 @media (min-width: 640px) {
