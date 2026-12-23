@@ -158,9 +158,9 @@
         ]
     }
     </script>
-    <link rel="stylesheet" href="/styles.css?v=54d2d0c6b5">
+    <link rel="stylesheet" href="/styles.css?v=de00d72be8">
     <script src="/theme.js?v=f3affa5e8f"></script>
-    <script src="/main.js?v=d04ea19cdb" defer></script>
+    <script src="/main.js?v=868ed7a817" defer></script>
 </head>
 <body>
     <!-- Icon sprite: 24px grid, 2px stroke. -->
@@ -239,8 +239,8 @@
                         slow replies
                     </h1>
                     <p class="hero-sub">
-                        We build an AI agent that answers enquiries, follows up every lead and
-                        waits for your OK on anything important. Start with one task.
+                        We build teams of AI agents that answer enquiries, follow up every lead and
+                        wait for your OK on anything important. Start with one task.
                     </p>
                     <div class="hero-actions">
                         <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">
@@ -250,16 +250,22 @@
                     </div>
                     <p class="hero-note">Written quote first. Reply within one business day.</p>
                 </div>
-                <figure class="chat" aria-label="Demo: an AI agent handling a customer enquiry">
-                    <figcaption>Demo: a salon enquiry, 9:40 pm</figcaption>
-                    <p class="msg msg-in">Hi, any slot on Saturday? What does a haircut and colour cost?</p>
-                    <p class="work">Agent checked the calendar</p>
-                    <p class="work">Agent checked the price list</p>
-                    <div class="draft">
-                        <p class="msg msg-out">Saturday 11:30 is free. Cut and colour is &#8377;2,400. Shall I hold it for you?</p>
-                        <button type="button" class="button button-primary button-small" id="chat-send">Approve and send</button>
-                        <p id="chat-state" class="work" role="status"></p>
+                <figure class="run" aria-label="Demo: several AI agents working together on one enquiry">
+                    <figcaption><strong>Agent run</strong><span>Demo</span></figcaption>
+                    <div class="run-step run-trigger"><strong>New enquiry, 9:40 pm</strong><span>Haircut and colour on Saturday?</span></div>
+                    <div class="run-step run-lead"><strong>Orchestrator</strong><span>Plans the job and hands it to three agents</span></div>
+                    <ul class="run-agents">
+                        <li><strong>Calendar agent</strong><span>Reads your calendar</span><em>11:30 free</em></li>
+                        <li><strong>Pricing agent</strong><span>Reads your price list</span><em>&#8377;2,400</em></li>
+                        <li><strong>CRM agent</strong><span>Reads customer history</span><em>Returning</em></li>
+                    </ul>
+                    <div class="run-step run-gate">
+                        <strong id="run-status">Waiting for your approval</strong>
+                        <button type="button" class="button button-primary button-small" id="run-approve">Approve</button>
                     </div>
+                    <ul class="run-actions" aria-label="Actions the agents take after approval">
+                        <li>Reply sent</li><li>Slot held</li><li>Lead saved</li><li>Follow-up set</li>
+                    </ul>
                 </figure>
             </div>
 

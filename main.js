@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setUpProcessTabs();
     setUpContactForm();
     setUpTopicLinks();
-    setUpChatDemo();
+    setUpRunDemo();
     document.getElementById('year').textContent = String(new Date().getFullYear());
 });
 
@@ -229,12 +229,12 @@ function buildMailto({ name, email, phone, topic, message }) {
 
 // ------------------------------------------------------------- hero demo
 
-// The visitor plays the business owner: nothing is sent until they approve.
-function setUpChatDemo() {
-    const button = document.getElementById('chat-send');
+// The visitor plays the business owner: the agents act only after approval.
+function setUpRunDemo() {
+    const button = document.getElementById('run-approve');
     button.addEventListener('click', () => {
-        document.querySelector('.draft').classList.add('is-sent');
-        document.getElementById('chat-state').textContent = 'Sent. Lead saved for follow-up.';
+        document.querySelector('.run').classList.add('is-approved');
+        document.getElementById('run-status').textContent = 'Approved. Agents are acting';
         button.hidden = true;
     });
 }

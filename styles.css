@@ -611,32 +611,79 @@ ul, ol { padding: 0; list-style: none; }
 
 .hero .stats { margin-top: var(--space-7); }
 
-/* An enquiry thread: the one moving thing on the page. It plays once. */
-.chat { display: flex; flex-direction: column; gap: var(--space-3); max-width: 440px; margin-top: var(--space-7); }
+/* One agent run, top to bottom: trigger, orchestrator, agents working side
+   by side, your approval, then the actions. It plays once. */
+.run { display: grid; margin-top: var(--space-7); font-size: 14px; line-height: 1.4; }
 
 @media (min-width: 960px) {
-    .chat { margin: 0 0 0 auto; }
+    .run { margin: 0; }
 }
 
-.chat figcaption, .work { color: var(--text-muted); font-size: 13px; }
+.run figcaption { display: flex; justify-content: space-between; padding-bottom: var(--space-3); color: var(--text-muted); }
 
-.msg { padding: var(--space-3) var(--space-4); border-radius: 18px; font-size: 16px; }
+.run figcaption strong { color: var(--text-primary); font-size: 16px; }
 
-.msg-in { align-self: flex-start; max-width: 85%; border-bottom-left-radius: 4px; background: var(--bg-surface-2); }
+.run span { color: var(--text-muted); }
 
-.draft { display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-3); }
+.run-step { display: grid; gap: 2px; padding: var(--space-3) var(--space-4); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
 
-.draft .msg { max-width: 85%; border: 1px dashed var(--text-muted); border-bottom-right-radius: 4px; }
+.run-lead { border-color: var(--text-primary); background: var(--text-primary); color: var(--bg-app); }
 
-.draft.is-sent .msg { border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); }
+.run .run-lead span { color: inherit; opacity: 0.8; }
 
-.work:empty { display: none; }
+/* Connectors: a stem down from each step to the next. */
+.run-lead, .run-gate, .run-actions { position: relative; margin-top: 20px; }
 
-.chat > .work, .chat > .draft { animation: arrive 300ms var(--ease) both; }
+.run-lead::before, .run-gate::before, .run-actions::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 100%;
+    width: 2px;
+    height: 20px;
+    background: var(--border-strong);
+}
 
-.chat > .work:nth-of-type(2) { animation-delay: 900ms; }
-.chat > .work:nth-of-type(3) { animation-delay: 1700ms; }
-.chat > .draft { animation-delay: 2500ms; }
+.run-lead::before { bottom: calc(100% + 1px); }
+
+.run-agents { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); padding-top: 20px; }
+
+/* The fork: one stem, a crossbar, then a drop into each agent. */
+.run-agents::before { content: ""; position: absolute; top: 0; left: 50%; width: 2px; height: 10px; background: var(--border-strong); }
+
+.run-agents::after { content: ""; position: absolute; top: 10px; left: 16%; right: 16%; height: 2px; background: var(--border-strong); }
+
+.run-agents li { position: relative; display: grid; align-content: start; gap: 4px; padding: var(--space-3); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
+
+.run-agents li::before { content: ""; position: absolute; bottom: 100%; left: 50%; width: 2px; height: 10px; background: var(--border-strong); }
+
+.run-agents span { font-size: 12px; }
+
+.run-agents em { margin-top: var(--space-2); color: var(--text-primary); font-size: 15px; font-style: normal; font-weight: 700; }
+
+.run-gate { grid-template-columns: 1fr auto; align-items: center; min-height: 66px; border-style: dashed; border-color: var(--text-primary); }
+
+.run-gate .button[hidden] { display: none; }
+
+.run-actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); }
+
+.run-actions li { padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); background: var(--bg-surface-2); color: var(--text-muted); }
+
+.run-actions li::before { content: "\25CB  "; }
+
+.run.is-approved .run-actions li { background: var(--accent); color: var(--on-accent); font-weight: 600; animation: arrive 300ms var(--ease) both; }
+
+.run.is-approved .run-actions li::before { content: "\2713  "; }
+
+.run.is-approved .run-actions li:nth-child(2) { animation-delay: 400ms; }
+.run.is-approved .run-actions li:nth-child(3) { animation-delay: 800ms; }
+.run.is-approved .run-actions li:nth-child(4) { animation-delay: 1200ms; }
+
+.run-lead { animation: arrive 300ms var(--ease) 500ms both; }
+.run-agents li { animation: arrive 300ms var(--ease) 1100ms both; }
+.run-agents li:nth-child(2) { animation-delay: 1500ms; }
+.run-agents li:nth-child(3) { animation-delay: 1900ms; }
+.run-gate { animation: arrive 300ms var(--ease) 2500ms both; }
 
 @keyframes arrive { from { opacity: 0; } }
 
