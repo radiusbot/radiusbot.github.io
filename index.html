@@ -158,9 +158,9 @@
         ]
     }
     </script>
-    <link rel="stylesheet" href="/styles.css?v=1565f79583">
+    <link rel="stylesheet" href="/styles.css?v=599c7e9372">
     <script src="/theme.js?v=f3affa5e8f"></script>
-    <script src="/main.js?v=437b919c19" defer></script>
+    <script src="/main.js?v=d04ea19cdb" defer></script>
 </head>
 <body>
     <!-- Icon sprite: 24px grid, 2px stroke. -->
@@ -232,16 +232,11 @@
     <main id="main">
         <!-- ================================================================ HERO -->
         <section class="hero" aria-labelledby="hero-title">
-            <div class="stars" aria-hidden="true"></div>
             <div class="container hero-inner">
                 <div class="hero-copy">
-                    <p class="pill">
-                        <img src="/assets/mark.svg" width="20" height="20" alt="">
-                        AI agents for growing businesses
-                    </p>
                     <h1 id="hero-title">
                         Stop losing customers to
-                        <span class="accent">slow replies</span>
+                        slow replies
                     </h1>
                     <p class="hero-sub">
                         We build an AI agent that answers enquiries, follows up every lead and
@@ -250,28 +245,21 @@
                     <div class="hero-actions">
                         <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">
                             Get my pilot quote
-                            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
                         </a>
                         <a href="#work" class="button button-ghost button-large">See what we've built</a>
                     </div>
                     <p class="hero-note">Written quote first. Reply within one business day.</p>
                 </div>
-                <figure class="agent-run" aria-label="Demo: how AI agents handle a customer enquiry">
-                    <figcaption><span class="run-dot" aria-hidden="true"></span>Agentic AI at work <span class="run-tag">Demo</span></figcaption>
-                    <ol class="run-flow" aria-hidden="true">
-                        <li><span>Enquiry</span></li>
-                        <li><span>Plan</span></li>
-                        <li><span>Use tools</span></li>
-                        <li><span>Your OK</span></li>
-                        <li><span>Reply</span></li>
-                    </ol>
-                    <ol class="run-log">
-                        <li><strong>Enquiry agent</strong><span>Customer asks for a Saturday slot and the price</span></li>
-                        <li><strong>Planner</strong><span>Splits it into two checks: calendar and price list</span></li>
-                        <li><strong>Tool agent</strong><span>Finds a free slot and the matching price</span></li>
-                        <li><strong>Writer agent</strong><span>Drafts the reply and saves the lead</span></li>
-                        <li><strong>You</strong><span>Approve, and the reply is sent</span></li>
-                    </ol>
+                <figure class="chat" aria-label="Demo: an AI agent handling a customer enquiry">
+                    <figcaption>Demo: a salon enquiry, 9:40 pm</figcaption>
+                    <p class="msg msg-in">Hi, any slot on Saturday? What does a haircut and colour cost?</p>
+                    <p class="work">Agent checked the calendar</p>
+                    <p class="work">Agent checked the price list</p>
+                    <div class="draft">
+                        <p class="msg msg-out">Saturday 11:30 is free. Cut and colour is &#8377;2,400. Shall I hold it for you?</p>
+                        <button type="button" class="button button-primary button-small" id="chat-send">Approve and send</button>
+                        <p id="chat-state" class="work" role="status"></p>
+                    </div>
                 </figure>
             </div>
 
@@ -296,35 +284,14 @@
         <!-- ============================================================= CASES -->
         <section id="cases" class="section" aria-labelledby="cases-title">
             <div class="container">
-                <div class="section-head centered">
-                    <p class="kicker">Sound familiar?</p>
+                <div class="section-head">
                     <h2 id="cases-title">Where an agent pays off first</h2>
                 </div>
-                <ul class="ai-offers">
-                    <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-                        <h3>Clinics and salons</h3>
-                        <p>Calls and messages about free slots pile up while you are with a customer.</p>
-                        <p class="case-fix">The agent answers, offers times and books after your OK.</p>
-                    </li>
-                    <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></span>
-                        <h3>Property brokers and builders</h3>
-                        <p>Leads go cold because nobody followed up in time.</p>
-                        <p class="case-fix">The agent replies, asks budget and area, and reminds you to call.</p>
-                    </li>
-                    <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span>
-                        <h3>Shops and distributors</h3>
-                        <p>You answer the same price and stock questions all day.</p>
-                        <p class="case-fix">The agent answers from your own price list.</p>
-                    </li>
-                    <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
-                        <h3>Manufacturers and service firms</h3>
-                        <p>Quote requests sit in the inbox for days.</p>
-                        <p class="case-fix">The agent reads each request and drafts the quote for you to check.</p>
-                    </li>
+                <ul class="rows">
+                    <li><h3>Clinics and salons</h3><p>Calls and messages about free slots pile up while you are with a customer.</p><p>The agent answers, offers times and books after your OK.</p></li>
+                    <li><h3>Property brokers and builders</h3><p>Leads go cold because nobody followed up in time.</p><p>The agent replies, asks budget and area, and reminds you to call.</p></li>
+                    <li><h3>Shops and distributors</h3><p>You answer the same price and stock questions all day.</p><p>The agent answers from your own price list.</p></li>
+                    <li><h3>Manufacturers and service firms</h3><p>Quote requests sit in the inbox for days.</p><p>The agent reads each request and drafts the quote for you to check.</p></li>
                 </ul>
                 <ol class="next-steps pilot-steps">
                     <li><span>1</span><div><strong>Pick one task</strong><p>Tell us what costs you the most customers or hours.</p></div></li>
@@ -337,38 +304,33 @@
         <!-- ================================================================== AI -->
         <section id="ai" class="section" aria-labelledby="ai-title">
             <div class="container">
-                <div class="section-head split-head">
+                <div class="section-head">
                     <div>
-                        <p class="kicker">Agentic AI</p>
                         <h2 id="ai-title">Put an AI agent to work in your business</h2>
                     </div>
                     <p>For shops, clinics, property and service businesses, and startups. Start with the one task that costs you the most time or customers.</p>
                 </div>
                                     <ul class="ai-offers">
                         <li class="service">
-                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
                             <h3>AI agent development</h3>
                             <p>Custom agents that use your tools and data to carry out multi-step tasks, with a person approving important actions.</p>
                         </li>
                         <li class="service">
-                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></span>
                             <h3>AI customer assistant</h3>
                             <p>Assistants for websites and apps that answer customer questions from your own content and pass leads to your team.</p>
                         </li>
                         <li class="service">
-                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
                             <h3>Business workflow automation</h3>
                             <p>Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports.</p>
                         </li>
                         <li class="service">
-                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
                             <h3>AI features for existing apps</h3>
                             <p>Adding search, summaries, chat or content generation to an app or website you already have.</p>
                         </li>
                     </ul>
                 <div class="ai-cta">
                     <p>Tell us the task. You get a written quote before any work starts.</p>
-                    <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">Discuss my AI agent<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">Discuss my AI agent</a>
                 </div>
             </div>
         </section>
@@ -376,9 +338,8 @@
         <!-- =============================================================== WORK -->
         <section id="work" class="section" aria-labelledby="work-title">
             <div class="container">
-                <div class="section-head split-head">
+                <div class="section-head">
                     <div>
-                        <p class="kicker">Our work</p>
                         <h2 id="work-title">Apps we built, launched and run using our AI agents</h2>
                     </div>
                     <p>Six apps, each written once in Flutter and shipped to Android and iOS from one codebase: word games, puzzles, travel and land tools for India, and two new playbooks for content creators. Your product gets the same care.</p>
@@ -522,9 +483,8 @@
         <!-- =========================================================== SERVICES -->
         <section id="services" class="section section-raised" aria-labelledby="services-title">
             <div class="container">
-                <div class="section-head split-head">
+                <div class="section-head">
                     <div>
-                        <p class="kicker">Services</p>
                         <h2 id="services-title">Need an app or website too?</h2>
                     </div>
                     <p>Everything it takes to go from an idea to a product your customers can download or visit, in one place.</p>
@@ -532,32 +492,26 @@
 
                 <ul class="service-grid">
                     <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
                         <h3>Mobile app development</h3>
                         <p>One app for iPhone and Android, built with Flutter or React Native. Smooth, reliable and fast to update.</p>
                     </li>
                     <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span>
                         <h3>Website development</h3>
                         <p>Company sites, landing pages and web apps that load fast on phones and are easy to find on Google.</p>
                     </li>
                     <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg></span>
                         <h3>UI/UX design</h3>
                         <p>Clear screens and simple flows, designed and agreed with you before any code is written.</p>
                     </li>
                     <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg></span>
                         <h3>App Store &amp; Google Play launch</h3>
                         <p>Store listings, screenshots, privacy details and review. We take your app all the way to "live".</p>
                     </li>
                     <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg></span>
                         <h3>Subscriptions &amp; in-app purchases</h3>
                         <p>Free trials, subscriptions and one-time purchases on both stores, so your app can earn from day one.</p>
                     </li>
                     <li class="service">
-                        <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg></span>
                         <h3>Handover &amp; maintenance</h3>
                         <p>You get the code and the store and hosting accounts. Want us to keep it updated? Add ongoing maintenance.</p>
                     </li>
@@ -568,8 +522,7 @@
         <!-- ============================================================ PROCESS -->
         <section id="process" class="section" aria-labelledby="process-title">
             <div class="container">
-                <div class="section-head centered">
-                    <p class="kicker">Process</p>
+                <div class="section-head">
                     <h2 id="process-title">From idea to finished product in five steps</h2>
                 </div>
 
@@ -641,8 +594,7 @@
         <!-- ================================================================ FAQ -->
         <section id="faq" class="section section-raised" aria-labelledby="faq-title">
             <div class="container faq-wrap">
-                <div class="section-head centered">
-                    <p class="kicker">FAQ</p>
+                <div class="section-head">
                     <h2 id="faq-title">Questions, answered</h2>
                 </div>
                 <div class="faq">
@@ -694,7 +646,6 @@
         <section id="contact" class="contact" aria-labelledby="contact-title">
             <div class="container contact-grid">
                 <div class="contact-intro">
-                    <p class="kicker">Contact</p>
                     <h2 id="contact-title">Tell us what you want built</h2>
                     <ol class="next-steps">
                         <li><span>1</span><div><strong>Send your idea</strong><p>A few lines are enough to start.</p></div></li>

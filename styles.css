@@ -117,8 +117,8 @@
     color-scheme: light;
     --browser-chrome: #F7FAFC;
 
-    --bg-app: #F7FAFC;
-    --bg-alt: #EDF2F8;
+    --bg-app: #FFFFFF;
+    --bg-alt: #F4F6F8;
     --bg-surface: #FFFFFF;
     --bg-surface-2: #F1F5F9;
     --bg-panel: #FFFFFF;
@@ -147,7 +147,7 @@
     --accent-gradient: linear-gradient(100deg, #3A5A78, #3A5A78);
     --focus-halo: rgba(58, 90, 120, 0.25);
 
-    --hero-glow-low: rgba(58, 90, 120, 0.05);
+    --hero-glow-low: transparent;
     --hero-glow-high: transparent;
     --stars-display: none;
     --showcase-from: #FFFFFF;
@@ -162,7 +162,7 @@
     --logo-react: #087EA4;
 
     --shadow-card: 0 24px 60px -30px rgba(11, 19, 36, 0.25);
-    --glow-cyan: 0 14px 34px -22px rgba(11, 19, 36, 0.3);
+    --glow-cyan: none;
 }
 
 @media (min-width: 640px) {
@@ -330,7 +330,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 .section-raised {
-    background: linear-gradient(180deg, var(--bg-alt), var(--bg-app));
+    background: var(--bg-alt);
     border-top: 1px solid var(--border);
 }
 
@@ -592,108 +592,75 @@ ul, ol { padding: 0; list-style: none; }
     margin-top: var(--space-6);
 }
 
-/* ------------------------------------------------------------- agent run */
+/* ------------------------------------------------------------ hero layout */
 
-/* A looping demo in the hero: each agent lights up in turn and writes its
-   line. Without animation every step simply shows. */
-.agent-run {
-    --cycle: 10s;
-    max-width: 760px;
-    margin: var(--space-7) auto 0;
-    padding: var(--space-5);
-    border: 1px solid var(--accent-line);
-    border-radius: var(--radius-xl);
-    background: var(--bg-surface);
-    box-shadow: var(--glow-cyan);
-    text-align: left;
-}
+.hero { text-align: left; }
 
-.agent-run figcaption { display: flex; align-items: center; gap: var(--space-3); font-weight: 700; }
+.hero-inner h1 { margin-top: 0; margin-left: 0; }
 
-.run-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); animation: run-blink 1.2s ease-in-out infinite; }
+.hero-inner .hero-sub { margin-left: 0; }
 
-.run-tag { margin-left: auto; color: var(--text-muted); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
-
-.run-flow { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-2); margin-top: var(--space-5); }
-
-/* The wire between the agents, and the signal running along it. */
-.run-flow::before,
-.run-flow::after { content: ""; position: absolute; top: 9px; left: 10%; height: 2px; }
-
-.run-flow::before { width: 80%; background: var(--border-strong); }
-
-.run-flow::after { width: 0; background: var(--accent); animation: run-wire var(--cycle) linear infinite; }
-
-.run-flow li { position: relative; z-index: 1; display: grid; justify-items: center; gap: var(--space-2); color: var(--text-secondary); font-size: 13px; font-weight: 600; text-align: center; }
-
-.run-flow li::before {
-    content: "";
-    width: 20px;
-    height: 20px;
-    border: 3px solid var(--accent);
-    border-radius: 50%;
-    background: var(--bg-surface);
-    animation: run-node var(--cycle) linear infinite both;
-}
-
-.run-log { display: grid; gap: var(--space-2); margin-top: var(--space-5); }
-
-.run-log li {
-    display: grid;
-    grid-template-columns: 7.5em 1fr;
-    gap: var(--space-3);
-    padding: var(--space-2) var(--space-3);
-    border-radius: var(--radius-sm);
-    background: var(--bg-surface-2);
-    color: var(--text-secondary);
-    font-size: 14px;
-    animation: run-line var(--cycle) linear infinite both;
-}
-
-.run-log strong { color: var(--text-accent); }
-
-.run-flow li:nth-child(2)::before,
-.run-log li:nth-child(2) { animation-delay: 1.6s; }
-.run-flow li:nth-child(3)::before,
-.run-log li:nth-child(3) { animation-delay: 3.2s; }
-.run-flow li:nth-child(4)::before,
-.run-log li:nth-child(4) { animation-delay: 4.8s; }
-.run-flow li:nth-child(5)::before,
-.run-log li:nth-child(5) { animation-delay: 6.4s; }
-
-@keyframes run-blink { 50% { opacity: 0.25; } }
-
-@keyframes run-wire {
-    from { width: 0; }
-    64%, 92% { width: 80%; }
-    to { width: 80%; opacity: 0; }
-}
-
-@keyframes run-node {
-    0% { background: var(--bg-surface); transform: scale(1); }
-    4% { background: var(--accent); transform: scale(1.35); }
-    10%, 100% { background: var(--accent); transform: scale(1); }
-}
-
-@keyframes run-line {
-    from { opacity: 0; transform: translateX(-12px); }
-    5%, 80% { opacity: 1; transform: none; }
-    90%, 100% { opacity: 0.15; }
-}
-
-/* -------------------------------------------------- hero layout and cases */
+.hero-inner .hero-actions { justify-content: flex-start; }
 
 @media (min-width: 960px) {
-    .hero-inner { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: var(--space-7); align-items: center; text-align: left; }
-    .hero-inner .hero-sub { margin-left: 0; }
-    .hero-inner .hero-actions { justify-content: flex-start; }
-    .hero-inner h1 { font-size: clamp(44px, 5vw, 64px); }
-    .hero-inner .agent-run { width: 100%; margin: 0; }
+    .hero-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--space-8); align-items: center; }
+    .hero-inner h1 { font-size: clamp(44px, 5vw, 66px); }
 }
 
 .hero-note { margin-top: var(--space-4); color: var(--text-muted); font-size: 14px; }
 
 .hero .stats { margin-top: var(--space-7); }
+
+/* An enquiry thread: the one moving thing on the page. It plays once. */
+.chat { display: flex; flex-direction: column; gap: var(--space-3); max-width: 440px; margin-top: var(--space-7); }
+
+@media (min-width: 960px) {
+    .chat { margin: 0 0 0 auto; }
+}
+
+.chat figcaption, .work { color: var(--text-muted); font-size: 13px; }
+
+.msg { padding: var(--space-3) var(--space-4); border-radius: 18px; font-size: 16px; }
+
+.msg-in { align-self: flex-start; max-width: 85%; border-bottom-left-radius: 4px; background: var(--bg-surface-2); }
+
+.draft { display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-3); }
+
+.draft .msg { max-width: 85%; border: 1px dashed var(--text-muted); border-bottom-right-radius: 4px; }
+
+.draft.is-sent .msg { border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); }
+
+.work:empty { display: none; }
+
+.chat > .work, .chat > .draft { animation: arrive 300ms var(--ease) both; }
+
+.chat > .work:nth-of-type(2) { animation-delay: 900ms; }
+.chat > .work:nth-of-type(3) { animation-delay: 1700ms; }
+.chat > .draft { animation-delay: 2500ms; }
+
+@keyframes arrive { from { opacity: 0; } }
+
+/* ------------------------------------------------------------------ rows */
+
+.rows li { display: grid; gap: var(--space-2); padding: var(--space-5) 0; border-top: 1px solid var(--border-strong); }
+
+.rows h3 { font-size: 20px; }
+
+.rows p { color: var(--text-secondary); }
+
+.rows p:last-child { color: var(--text-primary); }
+
+@media (min-width: 760px) {
+    .rows li { grid-template-columns: 1fr 1.2fr 1.2fr; gap: var(--space-6); }
+}
+
+.pilot-steps { margin-top: var(--space-6); }
+
+@media (min-width: 760px) {
+    .pilot-steps { grid-template-columns: repeat(3, 1fr); }
+}
+
+.stats { margin-top: var(--space-7); }
 
 .case-fix { padding-top: var(--space-3); border-top: 1px solid var(--border); }
 
@@ -845,7 +812,6 @@ ul, ol { padding: 0; list-style: none; }
     transition: border-color 220ms var(--ease), transform 220ms var(--ease);
 }
 
-.app-card:hover { border-color: color-mix(in srgb, var(--app) 60%, var(--border)); transform: translateY(-3px); }
 
 .app-card[hidden] { display: none; }
 
@@ -881,7 +847,6 @@ ul, ol { padding: 0; list-style: none; }
     transition: transform 320ms var(--ease);
 }
 
-.app-card:hover .app-card-media img { transform: translateY(-6px); }
 
 .app-card-body {
     display: flex;
@@ -971,32 +936,7 @@ ul, ol { padding: 0; list-style: none; }
     .service-grid { grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
 }
 
-.service {
-    display: grid;
-    align-content: start;
-    gap: var(--space-3);
-    padding: var(--space-6) var(--space-5);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    background: linear-gradient(160deg, var(--card-from), var(--card-to));
-    transition: border-color 220ms var(--ease), transform 220ms var(--ease);
-}
-
-.service:hover { border-color: var(--accent-line); transform: translateY(-3px); }
-
-.service-icon {
-    display: grid;
-    place-items: center;
-    width: 52px;
-    height: 52px;
-    margin-bottom: var(--space-2);
-    border-radius: var(--radius-md);
-    background: var(--accent-soft);
-    box-shadow: inset 0 0 0 1px var(--accent-line);
-    color: var(--text-accent);
-}
-
-.service-icon .icon { width: 24px; height: 24px; }
+.service { display: grid; align-content: start; gap: var(--space-2); padding-top: var(--space-4); border-top: 2px solid var(--text-primary); }
 
 .service h3 { font-size: 20px; }
 

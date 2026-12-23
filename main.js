@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setUpProcessTabs();
     setUpContactForm();
     setUpTopicLinks();
-    setUpReveal();
+    setUpChatDemo();
     document.getElementById('year').textContent = String(new Date().getFullYear());
 });
 
@@ -227,27 +227,15 @@ function buildMailto({ name, email, phone, topic, message }) {
     return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-// --------------------------------------------------------- scroll reveal
+// ------------------------------------------------------------- hero demo
 
-function setUpReveal() {
-    if (!('IntersectionObserver' in window)) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    const targets = document.querySelectorAll(
-        '.section-head, .promise-inner, .app-card, .service, .banner, .process, .tech-card, .why, .faq details, .contact-intro, .form-card',
-    );
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { rootMargin: '0px 0px -10% 0px' });
-
-    targets.forEach((target) => {
-        target.classList.add('reveal');
-        observer.observe(target);
+// The visitor plays the business owner: nothing is sent until they approve.
+function setUpChatDemo() {
+    const button = document.getElementById('chat-send');
+    button.addEventListener('click', () => {
+        document.querySelector('.draft').classList.add('is-sent');
+        document.getElementById('chat-state').textContent = 'Sent. Lead saved for follow-up.';
+        button.hidden = true;
     });
 }
 
