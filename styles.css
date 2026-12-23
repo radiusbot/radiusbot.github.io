@@ -927,6 +927,10 @@ ul, ol { padding: 0; list-style: none; }
 
 .service p { color: var(--text-secondary); font-size: 15px; }
 
+.service p.bot-ask { color: var(--text-accent); font-size: 17px; font-weight: 600; }
+
+.bot-actions { justify-content: center; margin-top: var(--space-6); }
+
 /* ---------------------------------------------------------------- banner */
 
 .banner-wrap { padding: var(--space-8) 0 0; background: var(--bg-app); }
@@ -1414,3 +1418,5 @@ ul, ol { padding: 0; list-style: none; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .reveal { opacity: 1; transform: none; }
 }
+
+.section-head h2 { text-wrap: balance; }

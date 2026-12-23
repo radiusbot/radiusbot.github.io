@@ -5,7 +5,7 @@
 ## AI services
 
 - AI agent development: Custom agents that use your tools and data to carry out multi-step tasks, with a person approving important actions.
-- AI customer assistant: Assistants for websites and apps that answer customer questions from your own content and pass leads to your team.
+- WhatsApp, Instagram and website chat bots: answer customer questions, book appointments, capture leads, send reminders and hand over to a person. Messaging platform and AI usage fees apply.
 - Business workflow automation: Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports.
 - AI features for existing apps: Adding search, summaries, chat or content generation to an app or website you already have.
 - AI agent orchestration and hosting: roles, tools and handoffs between agents, human approval steps, deployment on the customer's cloud accounts or servers, and monitoring
