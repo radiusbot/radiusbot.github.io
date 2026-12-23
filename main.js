@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setUpContactForm();
     setUpTopicLinks();
     setUpRunDemo();
+    setUpStickyCta();
     document.getElementById('year').textContent = String(new Date().getFullYear());
 });
 
@@ -237,6 +238,21 @@ function setUpRunDemo() {
         document.getElementById('run-status').textContent = 'Approved. Agents are acting';
         button.hidden = true;
     });
+}
+
+// ------------------------------------------------------ phone contact button
+
+// Out of the way while the hero's own button or the form is on screen.
+function setUpStickyCta() {
+    const button = document.querySelector('.sticky-cta');
+    if (!('IntersectionObserver' in window)) return;
+    const onScreen = new Set();
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => onScreen[entry.isIntersecting ? 'add' : 'delete'](entry.target));
+        button.classList.toggle('is-hidden', onScreen.size > 0);
+    });
+    observer.observe(document.querySelector('.hero-actions'));
+    observer.observe(document.getElementById('contact'));
 }
 
 // ------------------------------------------------------------- app filter

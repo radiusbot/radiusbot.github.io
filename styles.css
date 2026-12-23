@@ -687,6 +687,15 @@ ul, ol { padding: 0; list-style: none; }
 
 @keyframes arrive { from { opacity: 0; } }
 
+/* Phones: the next step is always one tap away, until the form is on screen. */
+.sticky-cta { position: fixed; left: 16px; right: 16px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 40; }
+
+.sticky-cta.is-hidden { display: none; }
+
+@media (min-width: 760px) {
+    .sticky-cta { display: none; }
+}
+
 /* ------------------------------------------------------------------ rows */
 
 .rows li { display: grid; gap: var(--space-2); padding: var(--space-5) 0; border-top: 1px solid var(--border-strong); }
