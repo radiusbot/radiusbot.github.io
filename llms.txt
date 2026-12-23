@@ -8,6 +8,7 @@
 - AI customer assistant: Assistants for websites and apps that answer customer questions from your own content and pass leads to your team.
 - Business workflow automation: Automating repetitive work such as sorting enquiries, follow-ups, data entry from documents and reports.
 - AI features for existing apps: Adding search, summaries, chat or content generation to an app or website you already have.
+- AI agent orchestration and hosting: roles, tools and handoffs between agents, human approval steps, deployment on the customer's cloud accounts or servers, and monitoring
 
 ## Apps and web
 

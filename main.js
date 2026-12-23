@@ -89,7 +89,9 @@ function setUpProcessTabs() {
 function setUpTopicLinks() {
     const form = document.getElementById('contact-form');
     document.querySelectorAll('a[data-topic]').forEach((link) => {
-        link.addEventListener('click', () => { form.elements.topic.value = link.dataset.topic; });
+        link.addEventListener('click', () => {
+            form.querySelectorAll('[name="topic"]').forEach((box) => { box.checked = box.value === link.dataset.topic; });
+        });
     });
 }
 
@@ -105,7 +107,6 @@ function setUpContactForm() {
         name: form.elements.name,
         email: form.elements.email,
         phone: form.elements.phone,
-        topic: form.elements.topic,
         message: form.elements.message,
         honeypot: form.elements._honey,
     };
@@ -138,7 +139,8 @@ function setUpContactForm() {
         const name = fields.name.value.trim();
         const email = fields.email.value.trim();
         const phone = fields.phone.value.trim();
-        const topic = fields.topic.value;
+        const topic = [...form.querySelectorAll('[name="topic"]:checked')]
+            .map((box) => box.value).join(', ') || 'Something else';
         const message = fields.message.value.trim();
 
         // Bots fill every field; people never see this one. Pretend it
@@ -232,7 +234,7 @@ function setUpReveal() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const targets = document.querySelectorAll(
-        '.section-head, .promise-inner, .app-card, .service, .banner, .process, .tech-card, .why, .faq details, .agent-demo, .contact-intro, .form-card',
+        '.section-head, .promise-inner, .app-card, .service, .banner, .process, .tech-card, .why, .faq details, .contact-intro, .form-card',
     );
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {

@@ -160,9 +160,9 @@
     </script>
 
     <link rel="preload" as="image" href="/assets/apps/lexitile-search.jpg">
-    <link rel="stylesheet" href="/styles.css?v=69f9381e62">
+    <link rel="stylesheet" href="/styles.css?v=ddbdffe01f">
     <script src="/theme.js?v=f3affa5e8f"></script>
-    <script src="/main.js?v=93774d42aa" defer></script>
+    <script src="/main.js?v=437b919c19" defer></script>
 </head>
 <body>
     <!-- Icon sprite: 24px grid, 2px stroke. -->
@@ -257,6 +257,23 @@
                     </a>
                     <a href="#contact" class="button button-ghost button-large" data-topic="A mobile app">Build my app</a>
                 </div>
+                <figure class="agent-run" aria-label="Demo: how AI agents handle a customer enquiry">
+                    <figcaption><span class="run-dot" aria-hidden="true"></span>Agentic AI at work <span class="run-tag">Demo</span></figcaption>
+                    <ol class="run-flow" aria-hidden="true">
+                        <li><span>Enquiry</span></li>
+                        <li><span>Plan</span></li>
+                        <li><span>Use tools</span></li>
+                        <li><span>Your OK</span></li>
+                        <li><span>Reply</span></li>
+                    </ol>
+                    <ol class="run-log">
+                        <li><strong>Enquiry agent</strong><span>Customer asks for a Saturday slot and the price</span></li>
+                        <li><strong>Planner</strong><span>Splits it into two checks: calendar and price list</span></li>
+                        <li><strong>Tool agent</strong><span>Finds a free slot and the matching price</span></li>
+                        <li><strong>Writer agent</strong><span>Drafts the reply and saves the lead</span></li>
+                        <li><strong>You</strong><span>Approve, and the reply is sent</span></li>
+                    </ol>
+                </figure>
             </div>
 
             <div class="phone-fan" aria-label="Screens from our apps Lexitile, Block Puzzle and Where is My Train">
@@ -274,8 +291,8 @@
                         <dd>50K+</dd>
                     </div>
                     <div class="stat">
-                        <dt>Apps built and run by us, on Google Play and the App Store</dt>
-                        <dd>4</dd>
+                        <dt>Apps built by us: 4 live, 2 in store review</dt>
+                        <dd>6</dd>
                     </div>
                     <div class="stat">
                         <dt>Platforms from one codebase: web, Android and iOS</dt>
@@ -295,8 +312,7 @@
                     </div>
                     <p>For shops, clinics, property and service businesses, and startups. Start with the one task that costs you the most time or customers.</p>
                 </div>
-                <div class="ai-grid">
-                    <ul class="ai-offers">
+                                    <ul class="ai-offers">
                         <li class="service">
                             <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
                             <h3>AI agent development</h3>
@@ -318,17 +334,6 @@
                             <p>Adding search, summaries, chat or content generation to an app or website you already have.</p>
                         </li>
                     </ul>
-                    <figure class="agent-demo">
-                        <figcaption>Example: an enquiry agent</figcaption>
-                        <p class="agent-ask">&ldquo;Do you have a slot on Saturday, and what does it cost?&rdquo;</p>
-                        <ol class="agent-steps">
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Reads the enquiry and works out what the customer needs</span></li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Checks your price list and calendar</span></li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Drafts a reply and saves the lead to your sheet</span></li>
-                            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Waits for your OK, then sends it</span></li>
-                        </ol>
-                    </figure>
-                </div>
                 <div class="ai-cta">
                     <p>Tell us the task. You get a written quote before any work starts.</p>
                     <a href="#contact" class="button button-primary button-large" data-topic="An AI agent or automation">Discuss my AI agent<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -578,7 +583,7 @@
             <div class="container">
                 <div class="section-head centered">
                     <p class="kicker">Process</p>
-                    <h2 id="process-title">From idea to finished product in four steps</h2>
+                    <h2 id="process-title">From idea to finished product in five steps</h2>
                 </div>
 
                 <div class="process" data-tabs>
@@ -587,6 +592,7 @@
                         <button type="button" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" tabindex="-1"><span>02</span>Design</button>
                         <button type="button" role="tab" id="tab-3" aria-controls="step-3" aria-selected="false" tabindex="-1"><span>03</span>Build &amp; test</button>
                         <button type="button" role="tab" id="tab-4" aria-controls="step-4" aria-selected="false" tabindex="-1"><span>04</span>Launch &amp; handover</button>
+                        <button type="button" role="tab" id="tab-5" aria-controls="step-5" aria-selected="false" tabindex="-1"><span>05</span>Orchestrate &amp; host AI</button>
                     </div>
 
                     <div class="process-panel" role="tabpanel" id="step-1" aria-labelledby="tab-1">
@@ -628,6 +634,18 @@
                             </ul>
                         </div>
                         <span class="panel-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg></span>
+                    </div>
+                    <div class="process-panel" role="tabpanel" id="step-5" aria-labelledby="tab-5">
+                        <div>
+                            <h3>Orchestrate &amp; host AI agents</h3>
+                            <ul class="check-list">
+                                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Orchestration:</strong> each agent gets a clear job, the tools it may use and a handoff to the next one.</span></li>
+                                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Human control:</strong> important actions wait for your approval.</span></li>
+                                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Hosting:</strong> we deploy your agents on cloud accounts in your name, or on your own servers.</span></li>
+                                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Monitoring:</strong> logs, error alerts and running costs you can check.</span></li>
+                            </ul>
+                        </div>
+                        <span class="panel-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
                     </div>
                 </div>
             </div>
@@ -775,13 +793,12 @@
                             <p id="contact-phone-hint" class="field-hint">Include your country code, so we can call or message you.</p>
                         </div>
                         <fieldset class="field">
-                            <legend>What do you need?</legend>
+                            <legend>What do you need? Pick all that apply</legend>
                             <div class="choices">
-                                <label class="choice"><input type="radio" name="topic" value="An AI agent or automation"><span>AI agent</span></label>
-                                <label class="choice"><input type="radio" name="topic" value="A mobile app" checked><span>A mobile app</span></label>
-                                <label class="choice"><input type="radio" name="topic" value="A website"><span>A website</span></label>
-                                <label class="choice"><input type="radio" name="topic" value="A mobile app and a website"><span>Both</span></label>
-                                <label class="choice"><input type="radio" name="topic" value="Something else"><span>Something else</span></label>
+                                <label class="choice"><input type="checkbox" name="topic" value="An AI agent or automation"><span>AI agent</span></label>
+                                <label class="choice"><input type="checkbox" name="topic" value="A mobile app" checked><span>Mobile app</span></label>
+                                <label class="choice"><input type="checkbox" name="topic" value="A website"><span>Website</span></label>
+                                <label class="choice"><input type="checkbox" name="topic" value="Something else"><span>Something else</span></label>
                             </div>
                         </fieldset>
                         <div class="field">
