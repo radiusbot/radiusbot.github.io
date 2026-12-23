@@ -1,8 +1,10 @@
 # RadiusBot
 
-> RadiusBot sets up a website, Instagram and WhatsApp booking assistant for appointment-based businesses. It answers questions, offers free slots and waits for your OK.
+> RadiusBot is an agentic AI company. Its agents answer, book and follow up for appointment-based businesses, and ask the owner before anything important.
 
-## Booking assistant
+## Front desk agents
+
+- Enquiry, booking and follow-up agents working together
 
 - Channels: website chat, Instagram and WhatsApp
 - Answers questions from the business's own services, prices and timings
