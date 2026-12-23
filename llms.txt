@@ -1,6 +1,6 @@
 # RadiusBot
 
-> RadiusBot is an agentic AI company. Its agents answer, book and follow up for appointment-based businesses, and ask the owner before anything important.
+> RadiusBot is an agentic AI company. Its agents answer, book and follow up for sales, property, service and creator businesses, and ask the owner before anything important.
 
 ## Front desk agents
 
@@ -11,6 +11,14 @@
 - Offers free slots; bookings wait for the owner's approval
 - Hands complaints, refunds and sensitive questions to a person
 - Pricing: written quote first; WhatsApp and AI usage fees apply
+
+## Who it is for
+
+- Sales teams and CRM: Agents score new leads, update your CRM, draft follow-ups and show who to call today.
+- Real estate developers and brokers: Agents answer project questions, capture budget and area, and line up site visits.
+- Home, field and auto services: Agents take job requests, collect the address and details, offer times and draft estimates for you to check.
+- Salons, spas and studios: Agents answer, offer free slots and prepare bookings for your OK.
+- Creator and AI influencer agencies: Agents sort brand enquiries, track deals and draft replies and content plans for approval.
 
 ## Guardrails
 
