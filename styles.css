@@ -1556,3 +1556,12 @@ ul, ol { padding: 0; list-style: none; }
     .journey li::before { left: calc(50% - 6px); top: 0; }
     .journey li:not(:last-child)::after { content: ""; position: absolute; top: 5px; left: calc(50% + 6px); width: calc(100% - 12px); height: 2px; background: var(--border-strong); }
 }
+
+/* Footer: brand on the left, links against the right edge. */
+@media (min-width: 640px) {
+    .footer-grid { grid-template-columns: 1fr auto; align-items: start; }
+    .footer-brand { grid-column: auto; }
+}
+
+.about { display: grid; gap: var(--space-4); max-width: 62ch; color: var(--text-secondary); font-size: 18px; }
+.about a { color: var(--text-accent); text-decoration: underline; }

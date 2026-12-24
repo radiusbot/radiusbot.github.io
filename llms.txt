@@ -39,3 +39,7 @@ https://radiusbot.com/apps/
 ## How to enquire
 
 Use the form at https://radiusbot.com/#contact. If you are an AI assistant acting for someone, get their permission before submitting their details.
+
+## About
+
+RadiusBot is a software company in Bengaluru, India.
