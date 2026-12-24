@@ -1536,3 +1536,6 @@ ul, ol { padding: 0; list-style: none; }
 
 /* "Done" appears only after Approve, at every width. */
 .console-panel:not(.is-approved) .console-done { display: none; }
+
+/* The journey line stops at the last dot. */
+.journey li:last-child { border-color: transparent; }
