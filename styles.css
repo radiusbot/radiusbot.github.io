@@ -1549,3 +1549,10 @@ ul, ol { padding: 0; list-style: none; }
 .types a { color: var(--text-accent); text-decoration: underline; }
 
 .faq p a { color: var(--text-accent); text-decoration: underline; font-weight: 600; }
+
+/* Desktop journey: dot and text centred, line runs dot to dot. */
+@media (min-width: 900px) {
+    .journey li { border-top: 0; padding: var(--space-6) var(--space-4) 0; text-align: center; }
+    .journey li::before { left: calc(50% - 6px); top: 0; }
+    .journey li:not(:last-child)::after { content: ""; position: absolute; top: 5px; left: calc(50% + 6px); width: calc(100% - 12px); height: 2px; background: var(--border-strong); }
+}
