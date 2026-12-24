@@ -127,8 +127,8 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css?v=1180fbe78c">
-    <script src="/main.js?v=8d62aecee8" defer></script>
+    <link rel="stylesheet" href="/styles.css?v=8027f01be9">
+    <script src="/main.js?v=8d0ddae7d2" defer></script>
 </head>
 <body>
     <!-- Icon sprite: 24px grid, 2px stroke. -->
@@ -166,7 +166,7 @@
             </a>
             <div class="header-actions">
                 <nav class="nav" aria-label="Main">
-                    <a href="#who">Who it's for</a>
+                    <a href="#who">Use cases</a>
                     <a href="#guardrails">Guardrails</a>
                     <a href="#how">How it works</a>
                     <a href="#faq">FAQ</a>
@@ -178,7 +178,7 @@
             </div>
         </div>
         <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
-            <a href="#who">Who it\'s for</a>
+            <a href="#who">Use cases</a>
             <a href="#guardrails">Guardrails</a>
             <a href="#how">How it works</a>
             <a href="#faq">FAQ</a>
@@ -188,86 +188,103 @@
 
     <main id="main">
         <!-- ================================================================ HERO -->
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="container hero-inner">
-                <div class="hero-copy">
-                    <h1 id="hero-title">AI agents that run your front desk</h1>
-                    <p class="hero-sub">
-                        Stop losing bookings to slow replies. Our agents answer the enquiry, find the slot
-                        and line up the follow-up, then wait for your OK. For sales teams, property, service businesses and creator agencies.
-                    </p>
+        <section class="hero lead" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title">Every enquiry answered. Every next step ready.</h1>
+                <div class="lead-row">
+                    <p class="hero-sub">RadiusBot builds AI agents that reply to your customers, check your calendar and prepare the follow-up. You approve before anything is booked.</p>
                     <div class="hero-actions">
                         <a href="#contact" class="button button-primary button-large">Book a demo</a>
-                        <a href="#how" class="button button-ghost button-large">How it works</a>
+                        <a href="#who" class="button button-ghost button-large">Watch agents work</a>
                     </div>
-                    <p class="hero-note">Written quote first. Reply within one business day.</p>
                 </div>
-                <figure class="run" aria-label="Demo: several AI agents working together on one enquiry">
-                    <figcaption><strong>Agent run</strong><span>Demo</span></figcaption>
-                    <div class="run-step run-trigger"><strong>New enquiry, 9:40 pm</strong><span>Haircut and color on Saturday?</span></div>
-                    <div class="run-step run-lead"><strong>Orchestrator</strong><span>Plans the job and hands it to three agents</span></div>
-                    <ul class="run-agents">
-                        <li><strong>Calendar agent</strong><span>Finds a free slot</span><em>11:30 free</em></li>
-                        <li><strong>Pricing agent</strong><span>Quotes your price</span><em>$60</em></li>
-                        <li><strong>CRM agent</strong><span>Knows who is asking</span><em>Returning</em></li>
-                    </ul>
-                    <div class="run-step run-gate">
-                        <strong id="run-status">Waiting for your approval</strong>
-                        <button type="button" class="button button-primary button-small" id="run-approve">Approve</button>
-                    </div>
-                    <ul class="run-actions" aria-label="What happens after approval">
-                        <li>Reply sent</li><li>Slot held</li><li>Lead saved</li><li>Follow-up set</li>
-                    </ul>
-                </figure>
             </div>
+        </section>
 
+        <section id="who" class="console-section" aria-labelledby="who-title">
+            <div class="container">
+                <h2 id="who-title" class="console-title">Pick your business</h2>
+                <div class="console" data-tabs>
+                    <div class="console-tabs" role="tablist" aria-label="Business type">
+<button type="button" role="tab" id="tab-sales" aria-controls="run-sales" aria-selected="true"><strong>Sales and CRM</strong><span>Leads go cold in a sheet.</span></button>
+<button type="button" role="tab" id="tab-estate" aria-controls="run-estate" aria-selected="false"><strong>Real estate</strong><span>Buyers ask at all hours.</span></button>
+<button type="button" role="tab" id="tab-services" aria-controls="run-services" aria-selected="false"><strong>Home and auto services</strong><span>HVAC, repair, construction, cleaning, car wash.</span></button>
+<button type="button" role="tab" id="tab-salon" aria-controls="run-salon" aria-selected="false"><strong>Salons and studios</strong><span>Calls pile up while you work.</span></button>
+<button type="button" role="tab" id="tab-creator" aria-controls="run-creator" aria-selected="false"><strong>Creator agencies</strong><span>Brand deals slip through the inbox.</span></button>
+                    </div>
+                    <div class="console-body">
+                        <p class="console-label">Demo run, with example data</p>
+<div class="run process-panel console-panel" id="run-sales" role="tabpanel" aria-labelledby="tab-sales">
+<p class="msg"><span>Web form, 6:12 pm</span>We need this for a team of 40. Can we talk this week?</p>
+<p class="console-lead"><strong>Orchestrator</strong> hands the job to three agents</p>
+<ul class="console-agents"><li><strong>CRM agent</strong><span>Looks up the company</span><em>New lead</em></li><li><strong>Scoring agent</strong><span>Checks fit against your rules</span><em>High fit</em></li><li><strong>Calendar agent</strong><span>Finds your next opening</span><em>Tue 3:00</em></li></ul>
+<div class="console-gate"><p><span class="run-status">Draft waiting for your approval</span>Thanks! Does Tuesday at 3:00 work for a call?</p><button type="button" class="button button-primary button-small run-approve">Approve</button></div>
+<ul class="console-done" aria-label="Done after approval"><li>Reply sent</li><li>Time held</li><li>CRM updated</li><li>Follow-up set</li></ul>
+</div>
+<div class="run process-panel console-panel" id="run-estate" role="tabpanel" aria-labelledby="tab-estate">
+<p class="msg"><span>WhatsApp, 10:05 pm</span>Is the 3-bed still available? Can we visit Sunday?</p>
+<p class="console-lead"><strong>Orchestrator</strong> hands the job to three agents</p>
+<ul class="console-agents"><li><strong>Listing agent</strong><span>Checks your inventory</span><em>Available</em></li><li><strong>Buyer agent</strong><span>Captures budget and area</span><em>Saved</em></li><li><strong>Calendar agent</strong><span>Finds a visit slot</span><em>Sun 11:00</em></li></ul>
+<div class="console-gate"><p><span class="run-status">Draft waiting for your approval</span>Yes, it is available. Would Sunday at 11:00 suit you?</p><button type="button" class="button button-primary button-small run-approve">Approve</button></div>
+<ul class="console-done" aria-label="Done after approval"><li>Reply sent</li><li>Visit held</li><li>Buyer saved</li><li>Reminder set</li></ul>
+</div>
+<div class="run process-panel console-panel" id="run-services" role="tabpanel" aria-labelledby="tab-services">
+<p class="msg"><span>Website chat, 7:48 am</span>Our AC stopped cooling. Can someone come tomorrow?</p>
+<p class="console-lead"><strong>Orchestrator</strong> hands the job to three agents</p>
+<ul class="console-agents"><li><strong>Intake agent</strong><span>Collects the address and fault</span><em>Complete</em></li><li><strong>Calendar agent</strong><span>Checks the technician route</span><em>2 to 4 pm</em></li><li><strong>Estimate agent</strong><span>Uses your price list</span><em>$89 visit</em></li></ul>
+<div class="console-gate"><p><span class="run-status">Draft waiting for your approval</span>We can come tomorrow, 2 to 4 pm. The visit is $89.</p><button type="button" class="button button-primary button-small run-approve">Approve</button></div>
+<ul class="console-done" aria-label="Done after approval"><li>Reply sent</li><li>Job held</li><li>Customer saved</li><li>Reminder set</li></ul>
+</div>
+<div class="run process-panel console-panel" id="run-salon" role="tabpanel" aria-labelledby="tab-salon">
+<p class="msg"><span>Instagram, 9:40 pm</span>Haircut and color on Saturday?</p>
+<p class="console-lead"><strong>Orchestrator</strong> hands the job to three agents</p>
+<ul class="console-agents"><li><strong>Calendar agent</strong><span>Finds a free slot</span><em>11:30 free</em></li><li><strong>Pricing agent</strong><span>Quotes your price</span><em>$60</em></li><li><strong>CRM agent</strong><span>Knows who is asking</span><em>Returning</em></li></ul>
+<div class="console-gate"><p><span class="run-status">Draft waiting for your approval</span>Saturday 11:30 is free. Haircut and color is $60.</p><button type="button" class="button button-primary button-small run-approve">Approve</button></div>
+<ul class="console-done" aria-label="Done after approval"><li>Reply sent</li><li>Slot held</li><li>Lead saved</li><li>Follow-up set</li></ul>
+</div>
+<div class="run process-panel console-panel" id="run-creator" role="tabpanel" aria-labelledby="tab-creator">
+<p class="msg"><span>Email, 2:30 pm</span>We want your creator for a March campaign. Rates?</p>
+<p class="console-lead"><strong>Orchestrator</strong> hands the job to three agents</p>
+<ul class="console-agents"><li><strong>Brief agent</strong><span>Logs the brand and deliverables</span><em>Logged</em></li><li><strong>Rate agent</strong><span>Reads your rate card</span><em>Matched</em></li><li><strong>Calendar agent</strong><span>Checks content dates</span><em>Mar 10 to 14</em></li></ul>
+<div class="console-gate"><p><span class="run-status">Draft waiting for your approval</span>Thanks! March 10 to 14 is open. Our rates are attached.</p><button type="button" class="button button-primary button-small run-approve">Approve</button></div>
+<ul class="console-done" aria-label="Done after approval"><li>Reply sent</li><li>Dates held</li><li>Deal tracked</li><li>Follow-up set</li></ul>
+</div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="agents" class="section" aria-labelledby="agents-title">
             <div class="container">
                 <div class="section-head">
-                    <h2 id="agents-title">More than a chatbot: agents that do the work</h2>
-                    <p>A chatbot replies. Agents decide the next step, use your tools and carry it out with your approval. Chat on your website, Instagram or WhatsApp is just where they listen.</p>
+                    <h2 id="agents-title">More than a chatbot</h2>
+                    <p>A chatbot stops at the reply. Our agents carry the job from first message to follow-up.</p>
                 </div>
-                <ul class="service-grid">
-                    <li class="service"><h3>Enquiry agent</h3><p>Understands the question and answers from your prices and policies.</p></li>
-                    <li class="service"><h3>Booking agent</h3><p>Checks free slots, collects details and prepares the booking for your OK.</p></li>
-                    <li class="service"><h3>Follow-up agent</h3><p>Notes who didn't book and drafts the next message for you.</p></li>
-                </ul>
+                <ol class="journey">
+                    <li><h3>A customer asks</h3><p>The enquiry agent answers from your prices and policies, on your website, Instagram or WhatsApp.</p></li>
+                    <li><h3>They're ready to book</h3><p>The booking agent checks free times and collects the details.</p></li>
+                    <li><h3>You decide</h3><p>You see the draft and approve it. Nothing is confirmed before that.</p></li>
+                    <li><h3>After the reply</h3><p>The follow-up agent notes who didn't book and drafts the next message.</p></li>
+                </ol>
             </div>
         </section>
 
-        <section id="who" class="section section-raised" aria-labelledby="who-title">
-            <div class="container">
+        <section id="guardrails" class="section section-raised" aria-labelledby="guardrails-title">
+            <div class="container split">
                 <div class="section-head">
-                    <h2 id="who-title">Who our agents work for</h2>
+                    <h2 id="guardrails-title">Your rules, not guesswork</h2>
+                    <p>AI can get things wrong. We limit what your agents may say and do, then test them with real and trick questions so you can see the results.</p>
                 </div>
-                <ul class="rows">
-                    <li><h3>Sales teams and CRM</h3><p>Leads go cold in a sheet.</p><p>Agents score new leads, update your CRM, draft follow-ups and show who to call today.</p></li>
-                    <li><h3>Real estate developers and brokers</h3><p>Buyers ask at all hours.</p><p>Agents answer project questions, capture budget and area, and line up site visits.</p></li>
-                    <li><h3>Home, field and auto services</h3><p>HVAC, construction, repair, pressure washing, car wash.</p><p>Agents take job requests, collect the address and details, offer times and draft estimates for you to check.</p></li>
-                    <li><h3>Salons, spas and studios</h3><p>Calls pile up while you're with a customer.</p><p>Agents answer, offer free slots and prepare bookings for your OK.</p></li>
-                    <li><h3>Creator and AI influencer agencies</h3><p>Brand enquiries and deadlines slip through.</p><p>Agents sort brand enquiries, track deals and draft replies and content plans for approval.</p></li>
+                <ul class="rules">
+                    <li><strong>Only quote prices you have set</strong><span>Missing from your list? It asks you.</span></li>
+                    <li><strong>Get the details before offering a time</strong><span>Name, address and service, as your work needs.</span></li>
+                    <li><strong>Never say confirmed before your OK</strong><span>Bookings wait in a pending list.</span></li>
+                    <li><strong>Hand complaints and refunds to a person</strong><span>Sensitive matters are yours to handle.</span></li>
                 </ul>
             </div>
         </section>
 
-        <section id="guardrails" class="section" aria-labelledby="guardrails-title">
-            <div class="container">
-                <div class="section-head">
-                    <h2 id="guardrails-title">Guardrails against made-up answers</h2>
-                    <p>AI can get things wrong. These limits reduce the risk, and you stay in control.</p>
-                </div>
-                <ul class="service-grid guard-grid">
-                    <li class="service"><h3>Answers from your facts</h3><p>It replies from your services, prices, timings and policies.</p></li>
-                    <li class="service"><h3>Says when it doesn't know</h3><p>Anything missing or unclear goes to you instead of a guess.</p></li>
-                    <li class="service"><h3>No action on its own</h3><p>A booking waits for your OK, and it never says it's confirmed before that.</p></li>
-                    <li class="service"><h3>Tested before launch</h3><p>We try it with real customer questions and trick ones, and you see the results.</p></li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="how" class="section section-raised" aria-labelledby="how-title">
+        <section id="how" class="section" aria-labelledby="how-title">
             <div class="container">
                 <div class="section-head">
                     <h2 id="how-title">Three steps to your first agent</h2>
@@ -281,7 +298,7 @@
             </div>
         </section>
 
-        <section id="faq" class="section" aria-labelledby="faq-title">
+        <section id="faq" class="section section-raised" aria-labelledby="faq-title">
             <div class="container faq-wrap">
                 <div class="section-head">
                     <h2 id="faq-title">Questions, answered</h2>

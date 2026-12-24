@@ -1428,3 +1428,82 @@ ul, ol { padding: 0; list-style: none; }
 @media (min-width: 1024px) {
     .service-grid.guard-grid { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* Phones: one card style for every stacked list, and tighter gaps. */
+@media (max-width: 759px) {
+    .section { padding: var(--space-7) 0; }
+    .section-head { margin-bottom: var(--space-5); }
+    .rows { display: grid; gap: var(--space-3); }
+    .rows li,
+    .service-grid .service { padding: var(--space-5) 20px; border: 1px solid var(--border-strong); border-radius: var(--radius-md); background: var(--bg-surface); }
+    .service-grid { gap: var(--space-3); }
+    .service p { font-size: 16px; }
+    .site-header { background: var(--black); }
+    .sticky-cta { box-shadow: 0 0 24px 20px var(--black); }
+}
+
+/* ------------------------------------------------------------ lead + console */
+.lead { padding-bottom: var(--space-7); }
+.lead h1 { max-width: 15ch; margin: 0; font-size: clamp(40px, 7.4vw, 92px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; }
+.lead-row { display: grid; gap: var(--space-5); margin-top: var(--space-6); }
+.lead .hero-sub { margin: 0; max-width: 52ch; }
+.lead .hero-actions { margin: 0; justify-content: flex-start; flex-wrap: wrap; }
+@media (min-width: 960px) { .lead-row { grid-template-columns: 1fr auto; align-items: end; gap: var(--space-8); } }
+
+.console-section { padding-bottom: var(--space-8); scroll-margin-top: var(--header-height); }
+.console-title { font-size: 20px; margin-bottom: var(--space-4); }
+.console { display: grid; border: 1px solid var(--border-strong); border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-panel); }
+.console-tabs { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: var(--space-4); border-bottom: 1px solid var(--border); }
+.console-tabs button { font: inherit; text-align: left; cursor: pointer; color: var(--text-secondary); background: transparent; border: 1px solid var(--border-strong); border-radius: var(--radius-pill); padding: 10px 16px; }
+.console-tabs button span { display: none; }
+.console-tabs button[aria-selected="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
+.console-body { padding: var(--space-5) var(--space-4); background: var(--bg-surface); min-width: 0; }
+.console-label { color: var(--text-muted); font-size: 14px; margin-bottom: var(--space-4); }
+.run.console-panel { display: grid; gap: var(--space-4); margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+.run.console-panel[hidden] { display: none; }
+.msg { justify-self: start; max-width: 34ch; font-size: 20px; line-height: 1.35; background: var(--bg-surface-2); border-radius: 18px 18px 18px 4px; padding: var(--space-4) 20px; }
+.msg span, .run-status { display: block; font-size: 13px; color: var(--text-muted); margin-bottom: 4px; }
+.console-lead { color: var(--text-secondary); }
+.console-lead strong { color: var(--text-primary); }
+.console-agents { display: grid; gap: var(--space-3); }
+.console-agents li { display: grid; gap: 2px; padding: var(--space-4); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--bg-panel); animation: step-in .45s var(--ease) both; }
+.console-agents li:nth-child(2) { animation-delay: .25s; }
+.console-agents li:nth-child(3) { animation-delay: .5s; }
+.console-agents span { color: var(--text-muted); font-size: 14px; }
+.console-agents em { font-style: normal; font-weight: 700; font-size: 20px; color: var(--text-accent); margin-top: var(--space-2); }
+.console-gate { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; justify-content: space-between; padding: var(--space-4) 20px; border: 1px solid var(--accent); border-radius: var(--radius-sm); animation: step-in .45s var(--ease) .75s both; }
+.console-done { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.console-done li { padding: 6px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-pill); font-size: 14px; opacity: .4; }
+.console-panel.is-approved .console-done li { opacity: 1; border-color: var(--accent); }
+@keyframes step-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (min-width: 760px) { .console-agents { grid-template-columns: repeat(3, 1fr); } .console-body { padding: var(--space-6); } }
+@media (min-width: 1024px) {
+    .console { grid-template-columns: 320px 1fr; }
+    .console-tabs { flex-direction: column; flex-wrap: nowrap; gap: var(--space-1); border-bottom: 0; border-right: 1px solid var(--border); }
+    .console-tabs button { border-color: transparent; border-radius: var(--radius-sm); padding: var(--space-4); }
+    .console-tabs button span { display: block; font-size: 14px; margin-top: 4px; }
+    .console-tabs button[aria-selected="true"] { background: var(--bg-surface-2); color: var(--text-primary); border-color: var(--accent); }
+    .console-tabs button[aria-selected="true"] span { color: var(--text-secondary); }
+}
+
+/* ------------------------------------------------------------ journey, rules */
+.journey { display: grid; gap: var(--space-5); }
+.journey li { position: relative; padding-left: var(--space-6); border-left: 2px solid var(--border-strong); }
+.journey li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.journey h3 { font-size: 20px; margin-bottom: var(--space-2); }
+.journey p, .rules span { color: var(--text-secondary); }
+@media (min-width: 900px) {
+    .journey { grid-template-columns: repeat(4, 1fr); gap: 0; }
+    .journey li { border-left: 0; border-top: 2px solid var(--border-strong); padding: var(--space-5) var(--space-5) 0 0; }
+    .journey li::before { left: 0; top: -7px; }
+}
+.split { display: grid; gap: var(--space-5); }
+.split .section-head { margin: 0; }
+.rules li { display: grid; gap: 4px; padding: var(--space-5) 0; border-top: 1px solid var(--border-strong); }
+.rules strong { font-size: 19px; }
+@media (min-width: 960px) { .split { grid-template-columns: 1fr 1.1fr; gap: var(--space-8); } }
+@media (prefers-reduced-motion: reduce) { .console-agents li, .console-gate { animation: none; } }
+.console-gate .button[hidden] { display: none; }
+.console-gate p { flex: 1 1 240px; }
+.hero.lead { padding-top: var(--space-7); padding-bottom: var(--space-6); }
+.lead h1 { max-width: 19ch; font-size: clamp(38px, 5.6vw, 68px); }

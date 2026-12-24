@@ -235,12 +235,13 @@ function buildMailto({ name, email, phone, topic, message }) {
 
 // The visitor plays the business owner: the agents act only after approval.
 function setUpRunDemo() {
-    if (!document.getElementById('run-approve')) return;
-    const button = document.getElementById('run-approve');
-    button.addEventListener('click', () => {
-        document.querySelector('.run').classList.add('is-approved');
-        document.getElementById('run-status').textContent = 'Approved';
-        button.hidden = true;
+    document.querySelectorAll('.run').forEach((run) => {
+        const button = run.querySelector('.run-approve');
+        button.addEventListener('click', () => {
+            run.classList.add('is-approved');
+            run.querySelector('.run-status').textContent = 'Approved and sent';
+            button.hidden = true;
+        });
     });
 }
 
