@@ -1539,3 +1539,13 @@ ul, ol { padding: 0; list-style: none; }
 
 /* The journey line stops at the last dot. */
 .journey li:last-child { border-color: transparent; }
+
+.console-sub { margin: calc(-1 * var(--space-2)) 0 var(--space-4); color: var(--text-secondary); }
+.types { margin-top: var(--space-7); }
+.types h3 { font-size: 20px; margin-bottom: var(--space-4); }
+.types ul { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.types li { padding: 6px 14px; border: 1px solid var(--border-strong); border-radius: var(--radius-pill); font-size: 15px; color: var(--text-secondary); }
+.types p { margin-top: var(--space-4); color: var(--text-muted); font-size: 15px; }
+.types a { color: var(--text-accent); text-decoration: underline; }
+
+.faq p a { color: var(--text-accent); text-decoration: underline; font-weight: 600; }
