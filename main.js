@@ -241,6 +241,7 @@ function setUpRunDemo() {
             run.classList.add('is-approved');
             run.querySelector('.run-status').textContent = 'Approved and sent';
             button.hidden = true;
+            run.querySelector('.console-done')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         });
     });
 }
@@ -258,6 +259,9 @@ function setUpStickyCta() {
     });
     observer.observe(document.querySelector('.hero-actions'));
     observer.observe(document.getElementById('contact'));
+    // The demo has its own Approve button; don't cover it.
+    const demo = document.querySelector('.console');
+    if (demo) observer.observe(demo);
 }
 
 // ------------------------------------------------------------- app filter

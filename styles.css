@@ -1507,3 +1507,32 @@ ul, ol { padding: 0; list-style: none; }
 .console-gate p { flex: 1 1 240px; }
 .hero.lead { padding-top: var(--space-7); padding-bottom: var(--space-6); }
 .lead h1 { max-width: 19ch; font-size: clamp(38px, 5.6vw, 68px); }
+
+/* Phones: the whole demo run fits one screen, as four numbered steps. */
+@media (max-width: 759px) {
+    .console-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: var(--space-3); }
+    .console-tabs button { flex: 0 0 auto; padding: 8px 14px; font-size: 15px; }
+    .console-body { padding: var(--space-4) var(--space-3); }
+    .console-label { margin-bottom: var(--space-3); font-size: 13px; }
+    .run.console-panel { gap: var(--space-3); }
+    .msg { max-width: none; justify-self: stretch; font-size: 17px; padding: var(--space-3) var(--space-4); }
+    .msg span::before { content: "1. Customer asks, "; }
+    .console-lead { font-size: 13px; color: var(--text-muted); }
+    .console-lead::before { content: "2. "; }
+    .console-lead strong { color: var(--text-muted); font-weight: 400; }
+    .console-agents { gap: 6px; }
+    .console-agents li { grid-template-columns: 1fr auto; align-items: center; padding: 10px var(--space-3); font-size: 15px; }
+    .console-agents li span { display: none; }
+    .console-agents em { margin: 0; font-size: 16px; }
+    .console-gate { padding: var(--space-3) var(--space-4); gap: var(--space-3); }
+    .console-gate p { flex-basis: 100%; font-size: 16px; }
+    .run-status::before { content: "3. You decide: "; }
+    .console-gate .button { width: 100%; min-height: 46px; }
+    .console-done { display: none; }
+    .console-panel.is-approved .console-done { display: flex; }
+    .console-done::before { content: "4. Done"; flex-basis: 100%; font-size: 13px; color: var(--text-muted); }
+    .console-done li { font-size: 13px; padding: 4px 10px; }
+}
+
+/* "Done" appears only after Approve, at every width. */
+.console-panel:not(.is-approved) .console-done { display: none; }
