@@ -127,8 +127,8 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css?v=d8a350d6db">
-    <script src="/main.js?v=25f6522d0c" defer></script>
+    <link rel="stylesheet" href="/styles.css?v=f75019d7c5">
+    <script src="/main.js?v=0594919187" defer></script>
 </head>
 <body>
     <!-- Icon sprite: 24px grid, 2px stroke. -->
@@ -362,17 +362,38 @@
                                    pattern="\+?[0-9 \(\)\-]{7,20}" aria-describedby="contact-phone-hint">
                             <p id="contact-phone-hint" class="field-hint">Include your country code, so we can call or message you.</p>
                         </div>
-                        <fieldset class="field">
-                            <legend>Your business</legend>
-                            <div class="choices">
-                                <label class="choice"><input type="checkbox" name="topic" value="Sales and CRM"><span>Sales and CRM</span></label>
-                                <label class="choice"><input type="checkbox" name="topic" value="Real estate"><span>Real estate</span></label>
-                                <label class="choice"><input type="checkbox" name="topic" value="Home and field services"><span>Home and field services</span></label>
-                                <label class="choice"><input type="checkbox" name="topic" value="Salon or studio"><span>Salon or studio</span></label>
-                                <label class="choice"><input type="checkbox" name="topic" value="Creator agency"><span>Creator agency</span></label>
-                                <label class="choice"><input type="checkbox" name="topic" value="Other"><span>Other</span></label>
-                            </div>
-                        </fieldset>
+                        <div class="field">
+                            <label for="contact-business">Your business (optional)</label>
+                            <select id="contact-business" name="topic">
+                                <option value="">Select</option>
+                                <option>Sales teams</option>
+                                <option>Real estate</option>
+                                <option>HVAC</option>
+                                <option>Plumbing</option>
+                                <option>Electrical</option>
+                                <option>Construction</option>
+                                <option>Cleaning</option>
+                                <option>Pest control</option>
+                                <option>Landscaping</option>
+                                <option>Moving</option>
+                                <option>Car wash and detailing</option>
+                                <option>Repair shops</option>
+                                <option>Salons and spas</option>
+                                <option>Gyms and studios</option>
+                                <option>Restaurants and cafes</option>
+                                <option>Event venues</option>
+                                <option>Hotels and rentals</option>
+                                <option>Travel agents</option>
+                                <option>Tutors and schools</option>
+                                <option>Photographers and planners</option>
+                                <option>Pet grooming and boarding</option>
+                                <option>Insurance</option>
+                                <option>Accounting, legal and consulting</option>
+                                <option>Online stores</option>
+                                <option>Creator agencies</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
                         <div class="field">
                             <label for="contact-message">Your message</label>
                             <textarea id="contact-message" name="message" rows="5" required placeholder="What do customers ask you most?"></textarea>
@@ -406,6 +427,12 @@
                         <img src="/assets/lockup-on-dark.png" width="160" height="48" loading="lazy" alt="RadiusBot">
                     </a>
                     <p>Agentic AI for businesses that answer, book and follow up.</p>
+                    <ul class="social" aria-label="RadiusBot on social media">
+                        <li><a href="https://www.linkedin.com/company/radiusbot" target="_blank" rel="noopener me">LinkedIn</a></li>
+                        <li><a href="https://x.com/RadiusBot" target="_blank" rel="noopener me">X</a></li>
+                        <li><a href="https://www.instagram.com/theradiusbot" target="_blank" rel="noopener me">Instagram</a></li>
+                        <li><a href="https://www.youtube.com/@radiusbot" target="_blank" rel="noopener me">YouTube</a></li>
+                    </ul>
                 </div>
                 <nav aria-labelledby="footer-company">
                     <h2 id="footer-company">Explore</h2>

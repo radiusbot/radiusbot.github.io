@@ -93,7 +93,7 @@ function setUpTopicLinks() {
     const form = document.getElementById('contact-form');
     document.querySelectorAll('a[data-topic]').forEach((link) => {
         link.addEventListener('click', () => {
-            form.querySelectorAll('[name="topic"]').forEach((box) => { box.checked = box.value === link.dataset.topic; });
+            form.elements.topic.value = link.dataset.topic;
         });
     });
 }
@@ -143,8 +143,7 @@ function setUpContactForm() {
         const name = fields.name.value.trim();
         const email = fields.email.value.trim();
         const phone = fields.phone.value.trim();
-        const topic = [...form.querySelectorAll('[name="topic"]:checked')]
-            .map((box) => box.value).join(', ') || 'Something else';
+        const topic = form.elements.topic.value || 'Not given';
         const message = fields.message.value.trim();
 
         // Bots fill every field; people never see this one. Pretend it
